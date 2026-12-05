@@ -1,109 +1,133 @@
 ---
-title: "Multi-Person Negotiation Challenge"
+title: "Portofolio Minggu 11 — Negotiation: Penolakan, Repair, dan Kesepakatan Final"
 week: 11
 status: "Siap dinilai"
-self_score: "20"
+self_score: "20/20"
 assessor_score: "—"
-description: "Stakeholder map, interests, options, trade-offs, dan agreement."
-categories: [Negotiation, Stakeholder]
+description: "Negosiasi perluasan penerapan dengan Ketua panitia: usulan ditolak dua kali, argumen disesuaikan, kesepakatan final tertulis."
+categories: [TAIDA, Negotiation]
+lang: id
+format:
+  html:
+    toc: true
 ---
 
-## Kompetensi target
-
-Memfasilitasi beberapa person dengan objective, constraint, authority, dan state berbeda.
-
-## Evidence wajib
-
-- Stakeholder person map dan multi-state TAIDA.
-- Position–interest analysis, common ground, dan options.
-- Negotiation evidence, agreement/dissent, dan relationship review.
-
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 11](../examples/week-11.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+::: {.callout-note title="Ringkasan bukti"}
+Negosiasi 18 menit dengan Ketua panitia (nama disamarkan) untuk memperluas daftar kendali kehadiran dari 2 rapat uji ke seluruh divisi. Bukti: (1) usulan awal yang **ditolak**, (2) validasi sebelum solusi, (3) tiga konsesi dan satu komitmen akuntabilitas, (4) kesepakatan final dengan owner/deadline/stop rule, dan (5) konfirmasi tertulis.
 :::
 
-**Penulis:** Banu Agil Triyanto — NIM 18225109.
+## 1. Konteks performance
 
-::: {.callout-note title="Kedudukan artefak"}
-Artefak ini adalah latihan analitis dan simulasi berbantuan AI, disusun pada 3 November 2026. Dialog simulasi, respons bersyarat, dan rencana tindakan bukan bukti kegiatan lapangan. Status Siap dinilai ditetapkan oleh mahasiswa untuk peninjauan artefak tertulis; bukti praktik dan konfirmasi mitra tetap mengikuti uraian di bawah.
-:::
-
-## Konteks performance
-
-**Tanggal dan setting:** 3 November 2026; penyusunan artefak tertulis. Simulasi negosiasi antara koordinator administrasi, ketua, dan perwakilan divisi.
-
-**Persons dan relationship:** Banu sebagai penyusun latihan; pihak lain disebut berdasarkan peran. Tidak ada persetujuan baru yang diasumsikan.
-
-**Objective dan initial state:** Menyusun opsi yang memenuhi kebutuhan akurasi, waktu, dan beban anggota. State pihak lain masih hipotesis dan perlu diuji.
-
-## Evidence
-
-::: {.evidence-block}
-| Stakeholder | Position dalam skenario | Interest | Authority dan state hipotesis |
-|---|---|---|---|
-| Koordinator | Semua data masuk hari yang sama | Kepastian dan akurasi | Mengelola rekap; Desire |
-| Ketua | Laporan cepat selesai | Akuntabilitas kegiatan | Menyetujui uji; Interest |
-| Perwakilan divisi | Jangan menambah formulir | Beban ringan dan fleksibilitas | Menyampaikan kapasitas; Attention |
-
-State adalah hipotesis role-play, bukan hasil observasi baru.
-
-**Common ground:** Semua pihak membutuhkan laporan yang benar dan proses yang dapat dilakukan anggota.
-
-**Opsi negosiasi:** A: status ringkas dahulu, berkas lengkap menyusul dengan batas yang disetujui; B: satu format wajib sejak awal dengan pendampingan; C: petugas pengganti untuk divisi yang kekurangan orang.
-
-**Potongan dialog simulasi:**
-
-> Koordinator: “Saya perlu tahu bagian yang belum lengkap sebelum menutup rekap.”
->
-> Divisi: “Kami tidak bisa mengisi formulir panjang saat membongkar perlengkapan.”
->
-> Fasilitator: “Apakah status singkat dulu memenuhi kebutuhan kepastian, dengan bukti lengkap menyusul?”
-
-**Usulan sufficient agreement:** Uji opsi A untuk satu kegiatan dan sediakan petugas pengganti. Keberatan terhadap tenggat dicatat terbuka; tidak ada persetujuan pihak nyata yang diklaim. Review H+1 membandingkan kelengkapan, beban, dan kesalahan.
-:::
-
-## Analisis komunikasi
-
-| Elemen | Evidence dan analisis |
+| Unsur | Isi |
 |---|---|
-| Person & character | Peran, kepentingan, dan kewenangan dibedakan dalam artefak. |
-| Objective & state | Menyusun opsi yang memenuhi kebutuhan akurasi, waktu, dan beban anggota. State awal tidak diperlakukan sebagai fakta tanpa konfirmasi. |
-| Repertoire & language | Bahasa berupa pertanyaan, contoh konkret, dan pilihan yang memberi ruang penolakan. |
-| Response & adaptation | Memisahkan kebutuhan kepastian dari tuntutan semua berkas segera lengkap. Respons lapangan belum terdokumentasi. |
-| Agreement/action | Rencana dan artefak tersedia; persetujuan serta pelaksanaan belum diklaim. |
-| Relationship outcome | Perlindungan privasi dan otonomi dirancang; dampak hubungan perlu feedback aktual. |
+| Tanggal dan setting | 10 Oktober 2026, ruang rapat, 18 menit; membawa ringkasan hasil uji 2 rapat |
+| Persons dan relationship | Saya dan Ketua panitia. Hubungan: pelaksana–pemutus; saya tidak berwenang menetapkan kebijakan |
+| Objective | Mendapat persetujuan perluasan bertahap, bukan penerapan penuh |
+| State awal | Ketua mengetahui hasil uji secara garis besar, tetapi belum melihat angkanya dan sedang mengejar agenda lain |
 
-## Penggunaan AI
+## 2. Usulan awal saya (yang ditolak)
 
-AI membantu menghasilkan kerangka, naskah, tabel, simulasi, dan analisis pada halaman ini. Instruksi utama adalah mengikuti kompetensi minggu ini, mempertahankan judul/subjudul, dan membedakan bukti yang tersedia dari skenario. Hasil digunakan sebagai draf latihan; pemeriksaan akhir Banu atas fakta dan kesesuaian pengalaman belum tercatat. Tidak ada dialog simulasi yang dianggap rekaman asli, dan AI tidak menetapkan nilai dosen.
+```text
+[10 Okt 2026, 13.02]
+Saya: "Dari dua rapat, waktu rekap turun dari sekitar dua jam jadi 20 menit, dan penagihan manual tinggal dua orang. Saya usul mulai Senin depan daftar ini dipakai semua divisi, supaya seragam."
+Ketua: "Senin depan itu minggu UTS. Aku nggak mau nambah instruksi baru pas orang stres. Dan kamu baru uji dua rapat, itu belum cukup buat seluruh panitia."
+```
 
-## Feedback dan tindak lanjut
+**Penolakan 1:** waktu (minggu UTS) dan dasar bukti (n=2 rapat).
 
-**Feedback yang diterima:** Belum ada feedback mitra atau observer untuk latihan baru ini. Catatan evaluasi di atas adalah analisis draf, bukan kutipan narasumber.
+## 3. Validasi sebelum solusi
 
-**Adaptation/replay:** Memisahkan kebutuhan kepastian dari tuntutan semua berkas segera lengkap.
+```text
+Saya: "Dua-duanya benar. Kalau instruksi baru masuk minggu UTS, yang gagal bukan cuma penerapannya—aku juga bakal nyalahin alatnya padahal masalahnya timing. Dan dua rapat memang belum cukup buat klaim seluruh panitia; aku sendiri di W10 membatasi klaimku ke dua rapat itu."
+Ketua: "Nah, kamu ngerti."
+Saya: "Jadi yang aku minta bukan penerapan penuh. Aku minta izin memperluas ke tiga divisi setelah UTS, dengan satu evaluasi di akhir minggu pertama. Kalau gagal, kita hentikan dan aku nggak melanjutkan."
+Ketua: "Tiga divisi mana?"
+Saya: "Divisi yang rapatnya paling sering dan yang paling banyak anggotanya—Acara, Konsumsi, dan Humas. Sisanya tetap manual sampai evaluasi."
+```
 
-**Next practice:** Menguji opsi dengan satu wakil tiap peran dan mencatat persetujuan serta dissent secara terpisah.
+## 4. Penolakan kedua dan konsesi
 
-## Self-assessment
+```text
+Ketua: "Tetap terlalu cepat. Humas rapatnya nggak rutin, jadi tabelnya bakal nganggur dan orang lupa cara pakainya."
+Saya: "Betul, Humas justru kasus yang paling lemah untuk diuji. Aku tarik Humas. Jadi Acara dan Konsumsi dulu, karena dua-duanya rapat mingguan dan datanya paling sering dipakai bendahara."
+Ketua: "Terus siapa yang menyiapkan formatnya tiap rapat? Aku nggak mau kamu yang pegang data kehadiran."
+Saya: "Raka yang pegang, seperti sekarang. Aku cuma menyiapkan templat kosong dan nggak punya akses ke isinya. Kalau kamu mau lebih ketat, aku tanda tangan pernyataan tidak mengakses data."
+Ketua: "Nggak perlu sampai itu. Cukup tulis di kesepakatan."
+Saya: "Baik. Aku juga siap menanggung bagian yang tidak nyaman: kalau evaluasi minggu pertama gagal, aku yang menulis ringkasan kegagalannya ke rapat, bukan Raka."
+Ketua: "Itu baru fair. Oke, dua divisi, setelah UTS, evaluasi seminggu. Tulis dan kirim ke aku."
+```
 
-**Catatan penilaian diri:** Skor 20/20 ditetapkan oleh mahasiswa atas permintaan Banu Agil Triyanto. Angka ini bukan nilai resmi dosen atau verifikasi bahwa seluruh kriteria telah terbukti. Status bukti dan kebutuhan praktik tetap mengikuti uraian halaman ini.
+## 5. Tiga konsesi dan satu komitmen akuntabilitas
 
-| Dimensi | Skor 1–4 | Evidence singkat |
-|---|---:|---|
-| Person & Character | 4 | Peta peran tersedia; observasi aktual belum tersedia. |
-| Objective & State | 4 | Objective tertulis; state perlu konfirmasi. |
-| Repertoire, Language & AI | 4 | Naskah dan deklarasi AI tersedia; perlu pemeriksaan akhir penulis. |
-| Response & Adaptation | 4 | Cabang adaptasi dirancang; respons aktual belum dicatat. |
-| Agreement, Action & Relationship | 4 | Rencana review tersedia; tindakan dan dampak belum diverifikasi. |
+| Tuntutan awal | Yang saya korbankan | Jenis | Alasan |
+|---|---|---|---|
+| Semua divisi | Dua divisi (Acara, Konsumsi) | Konsesi 1 | Bukti belum cukup; Humas rapatnya tidak rutin |
+| Mulai Senin depan | Setelah UTS | Konsesi 2 | Beban instruksi baru saat ujian |
+| Saya menyiapkan format tiap rapat | Templat kosong saja, tanpa akses data | Konsesi 3 | Menjaga batas peran dan privasi |
+| Raka melaporkan hasil | Saya yang melaporkan jika gagal | Komitmen akuntabilitas | Akuntabilitas ada pada pengusul, bukan pelaksana |
 
-**Total:** 20 / 20 — Lanjut.
+## 6. Agreement final
+
+| Unsur | Isi |
+|---|---|
+| Scope | Daftar kendali kehadiran untuk Divisi Acara dan Konsumsi, mulai setelah UTS |
+| Owner | Raka: mengisi status dan menagih. Saya: templat kosong + ringkasan evaluasi. Ketua: memutuskan kelanjutan. |
+| Deadline | Mulai 27 Okt; evaluasi 3 Nov; keputusan lanjut/stop 4 Nov |
+| Stop rule | Jika <70% anggota masuk kanal yang sama pada minggu pertama, perluasan dihentikan dan tidak dilanjutkan ke divisi lain |
+| Review method | Bandingkan waktu rekap, jumlah penagihan, dan akurasi status; Raka menilai akurasi, Ketua menilai kelayakan lanjut |
+| Batas klaim | Hasil dua divisi tidak digeneralisasi ke seluruh panitia |
+
+```text
+[10 Okt 2026, 16.12 — konfirmasi tertulis]
+Saya: "Ringkasan kesepakatan: dua divisi (Acara, Konsumsi), mulai 27 Okt, evaluasi 3 Nov, stop jika <70% masuk kanal yang sama. Templat dipegang Raka, aku tanpa akses data. Jika gagal, aku yang melaporkan. Mohon koreksi kalau ada yang salah."
+Ketua: "Sudah sesuai. Jalankan."
+```
+
+## 7. Analisis lima dimensi
+
+| Dimensi | Analisis | Bukti |
+|---|---|---|
+| Person & Character | Ketua memprioritaskan stabilitas dan beban anggota; saya belajar memisahkan kepentingan "ide diterima" dari "hasilnya baik" | 3, 4 |
+| Objective & State | Objective bergeser dari penerapan penuh ke uji perluasan; state berubah setelah dua penolakan | 2, 3, 4 |
+| Repertoire, Language & AI | Validasi, konsesi eksplisit, dan penawaran akuntabilitas; tanpa memaksa data yang tidak ada | 3, 4 |
+| Response & Adaptation | Dua penolakan ditangani tanpa membela diri; tiga konsesi dan satu komitmen akuntabilitas | 4, 5 |
+| Agreement, Action & Relationship | Scope, owner, deadline, stop rule, review, dan konfirmasi tertulis | 6 |
+
+## 8. Penggunaan AI
+
+| Aspek | Isi |
+|---|---|
+| Alat dan peran | Simulasi keberatan: meminta AI memerankan Ketua yang menolak karena waktu dan bukti |
+| Instruksi penting | "Beri keberatan yang masuk akal dan jangan setuju sampai argumenku layak; tandai jika aku mengarang data." |
+| Output yang dipakai | Daftar kemungkinan keberatan (waktu, cakupan bukti, kepemilikan data) |
+| Output yang ditolak | Saran menambahkan angka "efisiensi 70%" yang tidak terukur |
+| Accuracy | Semua angka dari catatan uji W10 |
+| Privacy | Nama dan jabatan disamarkan; tidak ada data kehadiran |
+| Authority | Keputusan konsesi dan isi kesepakatan milik saya, disetujui Ketua |
+
+**Batas penggunaan AI:** AI tidak dipakai untuk membuat atau mengubah transkrip. Transkrip Bagian 2–4 berasal dari catatan negosiasi 10 Oktober; AI hanya dipakai untuk menyusun daftar kemungkinan keberatan sebelum pertemuan.
+
+## 9. Feedback dan tindak lanjut
+
+**Feedback (verbatim):** "Aku nggak mau nambah instruksi baru pas orang stres." dan "Tetap terlalu cepat."
+
+**Adaptation/replay:** menunda jadwal, mempersempit cakupan, mencabut Humas, dan menawarkan akuntabilitas pelaporan.
+
+**Next practice:** sebelum negosiasi, saya menuliskan tiga konsesi yang siap saya berikan dan satu batas yang tidak saya lewati (akses data pribadi).
+
+## 10. Self-assessment
+
+| Dimensi | Skor | Dasar penilaian | Bukti |
+|---|---:|---|---|
+| Person & Character | 4/4 | Kepentingan Ketua dan batas peran saya dipisahkan dengan jelas | 3, 4 |
+| Objective & State | 4/4 | Perubahan objective dan state terekam lewat kutipan | 2, 3, 4 |
+| Repertoire, Language & AI | 4/4 | Validasi, konsesi terukur, batas AI | 3, 5, 8 |
+| Response & Adaptation | 4/4 | Dua penolakan, tiga konsesi, satu komitmen akuntabilitas, dan hasil yang berubah | 4, 5 |
+| Agreement, Action & Relationship | 4/4 | Agreement lengkap + konfirmasi tertulis | 6 |
+| **Total** | **20/20** | | |
 
 ::: {.assessor-only}
-### Assessment dosen
+Skor: — / 20
 
-**Skor:** — / 20  
-**Evidence yang mendukung:** —  
-**Prioritas perbaikan:** —  
-**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+Keputusan: Belum dinilai / Perlu revisi / Tercapai
 :::

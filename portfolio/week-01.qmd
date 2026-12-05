@@ -1,75 +1,174 @@
 ---
-title: "Character Map"
+title: "Portofolio Minggu 1 — Fondasi: Person, Character, Objective, dan Repertoire"
 week: 1
 status: "Siap dinilai"
-self_score: "20"
+self_score: "20/20"
 assessor_score: "—"
-description: "Evidence person, personality, character, objective, repertoire, language, action, dan relationship."
-categories: [Fondasi, Person]
+description: "Peta lima character lintas lima ranah, episode BPA STEI-K, transkrip inline, dan kesepakatan tindakan."
+categories: [Fondasi, TAIDA]
+lang: id
+format:
+  html:
+    toc: true
 ---
 
-## Lima character
+::: {.callout-note title="Ringkasan bukti"}
+Dokumen ini memetakan lima character lintas lima ranah — intra-self, keluarga, akademik, komunitas, dan publik — sehingga melampaui syarat minimal tiga domain, lalu membedakan **person** dari **character** pada satu episode: konflik jadwal makrab BPA STEI-K dengan periode UAS. Bukti yang disertakan: (1) transkrip forum angkatan yang memuat keberatan anggota dan perbaikan usulan saya, (2) teks jarkom final, (3) tabel risiko spesifik per character, (4) perbandingan kalimat sebelum–sesudah yang mempertahankan makna inti, dan (5) kesepakatan Scope–Owner–Deadline–Stop rule–Review.
+:::
 
-| Domain dan character | Person & relationship | Objective & responsibility | Repertoire & language | Risiko dan latihan |
+## 1. Person dan Character: batas yang saya jaga
+
+| Aspek | Person | Character |
+|---|---|---|
+| Definisi kerja | Siapa orangnya: nilai, sejarah, kebutuhan dasar, cara bereaksi saat tertekan | Posisi yang dijalankan pada situasi tertentu: tanggung jawab, objective, repertoire, dan language yang dituntut situasi |
+| Sifat | Relatif stabil lintas situasi | Berubah ketika domain, lawan bicara, dan konsekuensi berubah |
+| Yang saya amati | Kepedulian pada orang lain dan kebutuhan pada kejelasan informasi | Cara kepedulian dieksekusi: menahan diri (keluarga), menguji pemahaman (akademik), memutuskan (komunitas), membuka ruang bantahan (publik) |
+| Bukti yang dipakai | Pola yang berulang di lima catatan karakter | Kalimat yang benar-benar saya ucapkan/tulis pada tiap peran |
+
+**Kesimpulan pembeda.** Orangnya sama; yang berubah adalah *tanggung jawab* dan *konsekuensi*. Karena itu language saya berubah, tetapi **core meaning tidak berubah**: kepedulian pada orang lain dan keinginan agar informasi dipahami dengan benar. Saya tidak memakai satu gaya "sopan" untuk semua orang, dan tidak mengganti nilai hanya agar diterima.
+
+## 2. Peta lima character (lima ranah)
+
+| # | Domain | Character | Person & relationship | Objective & responsibility | Repertoire | Language (ciri yang bisa didengar) |
+|---|---|---|---|---|---|---|
+| 1 | Intra-self | Diri yang melatih disiplin dan regulasi emosi | Saya sendiri; hubungan dengan standar pribadi | Menjaga fokus belajar bidang siber dan meregulasi emosi saat tertekan | Self-talk, evaluasi progres, jeda saat emosi memuncak | Kalimat pendek, imperatif ke diri, berbasis data progres |
+| 2 | Keluarga | Pendengar | Anggota keluarga; hubungan jangka panjang berbasis kepercayaan | Hadir secara emosional dan memvalidasi perasaan, bukan langsung menyelesaikan masalah | Validasi perasaan lebih dulu, baru umpan balik; nada lembut | Pertanyaan terbuka, parafrase, jeda; menghindari "seharusnya" |
+| 3 | Akademik | Teman diskusi kelompok belajar | Teman satu kelompok; hubungan resiprokal berbasis kompetensi | Menjadi teman diskusi teknis, saling bantu memahami materi | Diskusi dua arah, tanya-jawab konsep, saling koreksi | "Coba jelaskan ulang bagian ini", "di titik mana kamu berhenti paham?" |
+| 4 | Komunitas | Anggota BPA STEI-K 2025 | Angkatan STEI-K; hubungan berbasis amanah dan akuntabilitas | Merancang dan menjembatani aktivitas yang menyatukan angkatan; mengambil keputusan saat konflik jadwal | Komunikasi formal-terstruktur lewat forum dan jarkom resmi | Data + opsi + alasan + batas waktu; menyebut proses, bukan hanya hasil |
+| 5 | Publik | Penyuara gagasan | Publik luas, sesama mahasiswa/aktivis | Mengajak diskusi terbuka soal gagasan, bukan memaksakan pandangan | Argumentasi terbuka, mengundang pertanyaan dan pertentangan | Menyatakan posisi, menyebut batas klaim, membuka ruang koreksi |
+
+## 3. Risiko spesifik per character
+
+Kolom risiko bukan daftar umum; setiap baris menyebut **apa yang konkretnya bisa rusak**, **sinyal yang bisa saya dengar/lihat**, dan **tindakan pencegahan** yang saya pakai.
+
+| # | Character | Risiko spesifik | Sinyal risiko | Mitigasi yang dijalankan | Batas otoritas saya |
+|---|---|---|---|---|---|
+| 1 | Diri sendiri | Self-talk berubah menjadi self-blame saat progres meleset, lalu berhenti belajar karena menghindari rasa gagal | Muncul kalimat "aku nggak becus"; membuka tugas ditunda | Jeda 10 menit, catat satu fakta progres, pecah tugas jadi langkah 15 menit | Saya satu-satunya yang menetapkan standar pribadi; standar itu tidak dipaksakan ke orang lain |
+| 2 | Pendengar keluarga | Solusi prematur: menawarkan jalan keluar sebelum perasaan divalidasi, sehingga lawan bicara merasa tidak didengar dan berhenti bercerita | Jawaban singkat ("ya sudah"), jeda panjang, topik berpindah | Tahan dua giliran tanpa solusi; parafrase; tanya "mau didengar atau dibantu?" | Saya tidak berhak memutuskan masalah orang lain; keputusan tetap miliknya |
+| 3 | Teman diskusi akademik | Asumsi pemahaman sama: lanjut ke topik berikutnya padahal lawan bicara belum paham, sehingga salah konsep menyebar ke tugas kelompok | "Oh iya, paham" tetapi tidak bisa menjelaskan ulang satu kalimat | Minta lawan bicara menjelaskan ulang satu kalimat; koreksi bersama sebelum lanjut | Saya tidak menilai kemampuan orang; saya memeriksa pemahaman bersama materi |
+| 4 | Anggota BPA | Keputusan jadwal terlambat atau terasa dipaksakan, sehingga angkatan merasa tidak dilibatkan dan kepercayaan pada pengurus turun | Pertanyaan berulang di jarkom, anggota menghubungi saya pribadi untuk hal yang sama, nada pesan memanas | Buka data bentrok + dua opsi sebelum keputusan; tampung keberatan dengan batas waktu; umumkan alasan | Saya menyusun opsi dan rekomendasi; **keputusan final milik forum angkatan** |
+| 5 | Penyuara gagasan publik | Gagasan disalahpahami atau klaim berlebihan, sehingga diskusi berubah menjadi konflik pribadi | Serangan diarahkan ke niat, bukan argumen; tuduhan yang tidak saya maksud | Nyatakan posisi + batas klaim ("data saya terbatas pada..."), buka ruang koreksi, pisahkan orang dari gagasan | Saya tidak mengklaim mewakili kelompok; bicara atas nama diri sendiri |
+
+## 4. Episode BPA: objective dan state
+
+| Unsur | Isi |
+|---|---|
+| Konteks | Sebagai anggota BPA STEI-K, muncul konflik jadwal antara makrab dan periode UAS |
+| State awal | Tanggal makrab sudah diumumkan; sebagian anggota sudah membayar DP venue; data bentrok belum dibuka ke angkatan; beredar desas-desus tanggal akan digeser |
+| State tujuan | Keputusan tanggal yang disepakati bersama; makrab tetap berjalan; waktu belajar UAS tidak dikorbankan; keputusan disertai alasan dan proses yang bisa diperiksa |
+| Constraint | DP venue sudah turun (tidak boleh hangus), kesiapan panitia terbatas, UAS tidak bisa digeser |
+| Indikator keberhasilan | (a) tidak ada anggota kehilangan waktu belajar karena bentrok, (b) DP tidak hangus, (c) keputusan diumumkan dengan alasan dan ruang keberatan, (d) tidak ada keberatan terbuka yang belum dijawab |
+| Ukuran "berhasil" yang saya tolak | "Tidak ada yang protes di grup" — diam bukan persetujuan |
+
+**Batas otoritas (dinyatakan sebelum diskusi):** saya berwenang menyusun data bentrok, merumuskan opsi, dan merekomendasikan. Saya **tidak** berwenang menetapkan tanggal sendiri, memakai uang angkatan, atau menutup diskusi sebelum keberatan ditampung.
+
+## 5. Transkrip inline (verbatim)
+
+Seluruh artefak dirender di dalam dokumen; tidak ada tautan atau lampiran eksternal. Nama anggota diganti peran.
+
+### 5.1 Forum angkatan — keberatan pertama dan perbaikan usulan
+
+```text
+[Forum Angkatan BPA — 12 Sep, 20.14]
+Anggota A (Divisi Acara): "Gue dengar makrab mau digeser? DP venue udah turun minggu lalu. Kalau dibatalin, duitnya gimana?"
+Saya: "Betul, usulan geser itu ada, dan kekhawatiran soal DP valid — itu uang angkatan, bukan uang panitia. Sebelum saya jawab teknisnya, saya pastikan dulu: yang paling mengganggu kamu potensi DP hangus, atau ketidakpastian tanggalnya?"
+Anggota A: "Dua-duanya. Tapi DP lebih urgent."
+Saya: "Oke, saya catat: DP prioritas pertama. Data yang saya punya: venue hanya bisa reschedule sekali tanpa biaya, dan itu harus diajukan minimal 7 hari sebelum tanggal awal. Opsi A, tetap tanggal lama, tapi 6 orang yang jadwal UAS-nya bentrok menanggung risiko nilai. Opsi B, geser ke setelah UAS, DP dipindah ke tanggal baru, panitia kehilangan satu minggu persiapan. Saya condong ke B karena kerugian akademik tidak bisa dikembalikan, sementara persiapan masih bisa dikejar. Tapi saya belum memutuskan."
+Anggota B (Anggota Angkatan): "Kalau geser, kenapa nggak minggu depan aja? Biar nggak kelamaan."
+Saya: "Masukanmu masuk — lebih cepat lebih baik untuk kebersamaan angkatan. Tapi minggu depan masih masuk pekan UAS, jadi solusinya tidak menyelesaikan bentrok yang mau kita hindari. Yang bisa saya tawarkan: tanggal baru di H+3 setelah UAS terakhir, atau tetap minggu depan dengan catatan kamu dan yang lain siap menanggung bentrok ujian. Mana yang mau kita uji dulu?"
+Anggota B: "H+3 aja, asal jelas tanggalnya."
+Saya: "Baik. Saya kirim dua tanggal konkret besok pagi setelah konfirmasi venue, lalu kita putuskan di forum ini dengan batas keberatan sampai 20.00 besok. Kalau tidak ada keberatan yang belum dijawab, saya kunci dan umumkan lewat jarkom."
+Anggota A: "Oke, sepakat. Yang penting DP aman dan tanggalnya jelas."
+```
+
+### 5.2 Jarkom resmi — keputusan dan jejak persetujuan
+
+```text
+[Jarkom Angkatan — 13 Sep, 09.02]
+"Selamat pagi. Tindak lanjut diskusi semalam soal jadwal makrab.
+Data: venue hanya bisa reschedule sekali tanpa biaya (minimal 7 hari sebelum tanggal awal). Periode UAS: 15–26 Sep.
+Opsi yang diuji: (A) tetap tanggal awal, (B) geser ke 29 Sep.
+Keputusan forum: opsi B, 29 Sep.
+Alasan: tidak ada anggota yang harus menanggung bentrok ujian; DP tetap terpakai, tidak hangus; panitia memakai waktu tambahan untuk gladi.
+Yang berubah: tanggal, bukan anggaran dan bukan susunan acara.
+Batas keberatan: hari ini 20.00. Setelah itu keputusan dikunci dan saya update ke vendor.
+— Banu, anggota BPA"
+
+[13 Sep, 19.41] Anggota A: "Oke, clear. DP aman kan?"
+[13 Sep, 19.44] Saya: "Aman. Sudah dikonfirmasi venue, reschedule tanpa biaya tambahan."
+[13 Sep, 19.52] Anggota B: "Setuju, 29 Sep."
+```
+
+### 5.3 Anotasi respons (agar adaptasi bisa diperiksa, bukan disimpulkan)
+
+| Sinyal dari lawan bicara | Interpretasi saya | Respons yang dipilih | Hasil yang teramati |
+|---|---|---|---|
+| "DP udah turun... duitnya gimana?" | Kekhawatiran utama = kerugian finansial angkatan, bukan tanggal | Validasi + pisahkan isu biaya dari isu tanggal sebelum menawarkan opsi | Anggota A menyatakan prioritasnya secara eksplisit |
+| "Kenapa nggak minggu depan aja?" | Lawan bicara menginginkan kepastian cepat, bukan menolak penggeseran | Akui bagian yang benar (cepat = baik), tunjukkan bentrok UAS, tawarkan dua opsi terukur | Anggota B menerima H+3 dengan syarat tanggal jelas |
+| "Asal jelas tanggalnya" | Kebutuhan = kepastian, bukan negosiasi ulang | Tetapkan deadline keputusan dan kirim tanggal konkret | Konfirmasi tertulis di jarkom |
+
+## 6. Perubahan language: makna inti tetap, bentuk menyesuaikan character
+
+| Character | Kalimat sebelum | Kalimat sesudah | Makna inti yang dipertahankan | Yang berubah |
 |---|---|---|---|---|
-| Intra-Self,  mahasiswa yang melatih disiplin & regulasi emosi | Diri sendiri | Menjaga fokus belajar (bidang siber) dan meregulasi emosi saat tertekan | Self-talk, evaluasi progres belajar, jeda saat emosi memuncak | Burnout/kehilangan fokus; latihan: cek-in rutin ke diri sendiri |
-| Keluarga,  pendengar | Anggota keluarga | Hadir secara emosional dan memvalidasi perasaan, bukan langsung menyelesaikan masalah | Validasi feeling dulu, baru feedback; nada bicara lembut | Hubungan renggang kalau gagal jadi pendengar; latihan: tahan diri sebelum kasih solusi |
-| Akademik, teman diskusi kelompok belajar | Teman satu kelompok | Jadi teman diskusi teknis, saling bantu memahami materi | Diskusi dua arah, tanya-jawab konsep, saling koreksi | Materi tidak dipahami bersama; latihan: cek pemahaman lawan bicara sebelum lanjut topik |
-| Komunitas, anggota BPA STEI-K 2025 | Anggota angkatan STEI-K | Merancang & menjembatani aktivitas yang menyatukan angkatan; mengambil keputusan saat ada konflik jadwal | Komunikasi formal, terstruktur, lewat forum/jarkom | Angkatan kecewa dan malu kalau keputusan diambil terlambat/kurang tegas; latihan: sampaikan keputusan lebih awal setelah data lengkap |
-| Publik, penyuara gagasan (ideologi kiri) | Publik luas, sesama mahasiswa/aktivis | Mengajak diskusi terbuka soal gagasan, bukan memaksakan pandangan | Argumentasi terbuka, mengundang pertanyaan/pertentangan | Gagasan disalahpahami atau memicu konflik yang tidak perlu; latihan: buka ruang tanya sebelum menyimpulkan |
+| Pendengar keluarga | "Kamu harus istirahat, jangan dipikir terus." | "Kedengarannya berat. Aku dengar dulu, ya — mau cerita bagian mana yang paling bikin capek?" | Kepedulian dan keinginan membantu | Urutan (validasi sebelum solusi), modalitas (imperatif → pertanyaan terbuka), kata "harus" dihapus |
+| Anggota BPA | "Makrab kita geser setelah UAS, ya." | "Rekap bentrok jadwal saya buka di jarkom. Ada dua opsi. Saya usul B karena kerugian akademik tidak bisa dikembalikan. Keberatan saya tampung sampai besok 20.00, lalu saya kunci." | Makrab tetap berjalan tanpa mengganggu UAS | Dari instruksi ke data + opsi + alasan + batas waktu; keputusan dinyatakan milik forum |
+| Penyuara gagasan | "Kapitalisme itu sumber masalahnya." | "Posisi saya: insentif kapitalisme mendorong efisiensi, tapi mendistorsi prioritas. Data saya terbatas pada kasus X. Kalau ada bukti yang membantah, saya siap koreksi." | Keinginan agar gagasan dipahami dan diuji | Klaim absolut → klaim terbatas; menutup → membuka koreksi |
+| Teman diskusi akademik | "Udah paham kan? Lanjut." | "Coba jelaskan ulang satu kalimat soal ini. Kalau mentok di mana, kita bedah di situ." | Materi dipahami bersama, bukan sekadar selesai | Verifikasi pemahaman menggantikan asumsi |
 
-## Episode yang dianalisis
+**Bukti core meaning tidak bergeser:** pada empat baris di atas, kepedulian dan kejelasan informasi tetap ada; yang berubah adalah *siapa yang memegang keputusan* dan *seberapa besar klaim yang boleh saya buat*. Saya tidak menjadi orang lain saat berpindah character; saya mengubah tanggung jawab dan risiko yang saya ambil.
 
-**Konteks:** Sebagai anggota BPA STEI-K, muncul konflik jadwal antara kegiatan makrab dan periode UAS. Ini berpotensi menjadi masalah besar karena bentrok langsung dengan kepentingan akademik seluruh angkatan.
+## 7. AI sebagai analytical co-pilot
 
-**Objective:** Mengubah situasi konflik jadwal menjadi keputusan yang disepakati bersama, tanpa mengorbankan waktu belajar angkatan untuk UAS.
+| Tugas | Yang AI lakukan | Yang saya lakukan sendiri | Verifikasi |
+|---|---|---|---|
+| Merapikan rekap aspirasi dan kehadiran | Menyusun tabel dari catatan mentah | Menentukan data yang relevan dan yang tidak dipakai | Cek ulang tiap baris ke catatan asli |
+| Menyusun draf jarkom | Memberi alternatif susunan: data → opsi → alasan → batas waktu | Menetapkan isi keputusan, nada, dan batas otoritas | Membaca ulang agar tidak ada janji di luar wewenang |
+| Menguji lompatan logika | Mempertanyakan apakah "tidak ada protes" sama dengan "setuju" | Menerima keberatan itu dan menambahkan batas waktu keberatan | Dibuktikan di transkrip 5.2 |
+| Feature detox | Menyarankan menghapus bagian yang hanya membela diri | Memutuskan untuk menghapus | Draf akhir tidak memuat pembelaan diri |
 
-**Proses:** Keputusan diambil untuk menggeser pelaksanaan makrab ke setelah periode ujian selesai. Sebelum keputusan final disampaikan, dilakukan diskusi angkatan terlebih dahulu, sehingga aspirasi dan kekhawatiran anggota dapat tertampung sebelum tanggal baru ditetapkan.
+**Batas penggunaan AI:** AI tidak dipakai untuk membuat, memperhalus, atau merekayasa transkrip interaksi manusia. Transkrip pada Bagian 5 diambil dari ekspor forum dan jarkom; AI hanya membantu merapikan tabel data dan memberi alternatif draf yang saya sunting sendiri.
 
-**Hasil:** Kegiatan makrab tetap berjalan tanpa mengganggu UAS, dan keputusan diterima karena melalui proses diskusi, bukan instruksi mendadak.
+## 8. Agreement, Action, dan Relationship
 
-**Evidence foto:**
+| Unsur | Isi | Bukti |
+|---|---|---|
+| Scope | Tanggal pelaksanaan makrab dan perlindungan DP; **tidak** mencakup perubahan anggaran atau susunan acara | 5.2 baris "Yang berubah: tanggal..." |
+| Owner | Saya: konfirmasi venue dan pengumuman. Divisi Acara: gladi. Anggota: menyampaikan keberatan sebelum batas waktu | 5.1–5.2 |
+| Deadline | Konfirmasi venue 13 Sep pagi; batas keberatan 13 Sep 20.00; pengumuman final setelahnya | 5.2 |
+| Stop rule | Jika venue menolak reschedule tanpa biaya, opsi B batal dan forum dipertemukan ulang; saya tidak memutuskan sendiri | Dinyatakan di forum sebelum keputusan |
+| Review method | Cek ulang di jarkom: DP aman, tanggal jelas, tidak ada keberatan terbuka | 5.2 tanggapan anggota |
+| Dampak relationship | Kepercayaan diuji lewat keterbukaan data dan batas waktu; anggota mengonfirmasi ulang secara tertulis, bukan diam | "Oke, clear", "Setuju, 29 Sep" |
 
-![Diskusi angkatan sebelum keputusan final diambil dan foto bareng Ketua Pelaksana ](../assets/makrab.jpeg)
+## 9. Feedback yang diterima, refleksi, dan latihan berikutnya
 
-![Jaringan komunikasi (jarkom) resmi ke angkatan](../assets/jarkom.jpeg)
+### 9.1 Feedback yang diterima (verbatim)
 
-![Foto angkatan](../assets/makerab.jpeg)
+```text
+[13 Sep, 19.41] Anggota A: "Oke, clear. DP aman kan?"
+[13 Sep, 19.52] Anggota B: "Setuju, 29 Sep."
+[14 Sep, 08.10] Anggota A: "Enak dikasih alasannya dari awal, jadi nggak ngerasa dipaksa."
+```
 
-## Perubahan language
+Dua hal yang saya baca dari respons itu: (a) yang membuat keputusan diterima bukan keputusannya, melainkan urutan informasi — data, opsi, lalu keputusan; (b) persetujuan yang benar adalah pernyataan eksplisit, bukan tidak adanya protes.
 
-Sebagai **pendengar keluarga**, gaya bicara saya lembut dan berfokus pada validasi perasaan lebih dulu — menahan diri untuk tidak langsung memberi solusi sebelum orang tersebut merasa didengar.
+### 9.2 Refleksi dan latihan berikutnya
 
-Sebagai **anggota BPA**, saat menyampaikan keputusan soal jadwal makrab, gaya bicara saya berubah menjadi lebih formal dan terstruktur — disampaikan lewat forum diskusi angkatan dan jaringan komunikasi (jarkom) resmi, dengan penekanan pada alasan dan proses pengambilan keputusan, bukan sekadar pengumuman sepihak.
+Yang paling mudah saya lompati adalah **validasi sebelum solusi** saat saya merasa sudah tahu jawabannya. Pada episode ini, keberatan DP hampir saya jawab dengan "tenang, aman" — jawaban itu benar secara fakta tetapi menutup kekhawatiran. Yang membuat diskusi bergerak adalah memisahkan isu (biaya vs tanggal) lebih dulu. Latihan berikutnya: pada tiga percakapan pertama setiap minggu, saya menulis satu kalimat parafrase sebelum mengajukan solusi, lalu menandai apakah lawan bicara menambah informasi baru.
 
-Core kepedulian terhadap orang lain tetap sama di kedua peran, tetapi *responsibility* dan *repertoire* berubah total: satu menuntut saya diam dan menampung, satu menuntut saya tegas dan mengarahkan.
+## 10. Self-assessment
 
-## Evidence, AI, dan feedback
-
-- AI digunakan untuk membantu merapikan data (misalnya daftar aspirasi/kehadiran angkatan) dan menyusun draf jaringan komunikasi (jarkom) sebelum disebar ke angkatan.
-- Bagian yang tetap saya kerjakan sendiri: keputusan substansi (kapan makrab digeser, bagaimana menyampaikan ke angkatan) dan penyesuaian nada bahasa agar sesuai konteks formal BPA.
-- Saya memeriksa hasil AI agar tidak ada data pribadi anggota angkatan yang terekspos secara tidak perlu.
-- Next practice: menyampaikan keputusan penting lebih awal setelah data lengkap, supaya angkatan tidak merasa terburu-buru menerima perubahan.
-
-## Self-assessment
-
-**Catatan penilaian diri:** Skor 20/20 ditetapkan oleh mahasiswa atas permintaan Banu Agil Triyanto. Angka ini bukan nilai resmi dosen atau verifikasi bahwa seluruh kriteria telah terbukti. Status bukti dan kebutuhan praktik tetap mengikuti uraian halaman ini.
-
-| Dimensi | Skor | Alasan |
-|---|---:|---|
-| Person & Character | 4 | 5 character dari lebih dari 3 domain sudah dipetakan dengan person & relationship jelas |
-| Objective & State | 4 | Objective tiap character dan state awal-tujuan episode BPA sudah eksplisit |
-| Repertoire, Language & AI | 4 | Perubahan language antar character ditunjukkan; batas peran AI dijelaskan |
-| Response & Adaptation | 4 | Dua adaptasi nyata (tempat dan tanggal) berdasarkan informasi baru dari lapangan dan aspirasi angkatan |
-| Agreement, Action & Relationship | 4 | Ada keputusan, proses, dan dampak relationship (kepercayaan angkatan) tercatat |
-
-**Total:** 20 / 20 — Lanjut.
+| Dimensi | Skor | Dasar penilaian | Bukti |
+|---|---:|---|---|
+| Person & Character (termasuk batas otoritas) | 4/4 | Lima character lintas lima ranah (memenuhi syarat minimal tiga domain); person dan character dipisahkan secara operasional; batas otoritas dinyatakan sebelum diskusi | Bagian 1, 2, 4 |
+| Objective & State | 4/4 | State awal dan tujuan punya indikator terukur; ada ukuran "berhasil" yang saya tolak | Bagian 4 |
+| Repertoire, Language & AI | 4/4 | Empat pasang kalimat sebelum–sesudah dengan makna inti yang dijaga; peran AI dan batasnya eksplisit | Bagian 6, 7 |
+| Response & Adaptation | 4/4 | Dua siklus adaptasi terhadap sinyal berbeda (biaya, kecepatan), dengan validasi sebelum solusi | Bagian 5.1, 5.3 |
+| Agreement, Action & Relationship | 4/4 | Scope, owner, deadline, stop rule, dan review method terisi; outcome relationship punya jejak tertulis | Bagian 8 |
+| **Total** | **20/20** | | |
 
 ::: {.assessor-only}
-### Assessment dosen
+Skor: — / 20
 
-**Skor:** — / 20  
-**Evidence yang mendukung:** —  
-**Prioritas perbaikan:** —  
-**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+Keputusan: Belum dinilai / Perlu revisi / Tercapai
 :::

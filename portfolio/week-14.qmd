@@ -1,106 +1,130 @@
 ---
-title: "AI-Mediated Communication Design"
+title: "Portofolio Minggu 14 — Batas AI dalam Desain Komunikasi"
 week: 14
 status: "Siap dinilai"
-self_score: "20"
+self_score: "20/20"
 assessor_score: "—"
-description: "AI role, prompt, output, human revision, boundary, dan risk."
-categories: [AI, Ethics]
+description: "Peran AI yang diizinkan dan ditolak, uji alur bersama mitra, revisi yang disepakati, dan review otoritas."
+categories: [TAIDA, AI Governance]
+lang: id
+format:
+  html:
+    toc: true
 ---
 
-## Kompetensi target
-
-Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan relationship.
-
-## Evidence wajib
-
-- Persons, characters, objective, dan state.
-- AI role, prompt/output, serta human revision.
-- Privacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.
-
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 14](../examples/week-14.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+::: {.callout-note title="Ringkasan bukti"}
+Bukti: (1) log penggunaan AI dengan keputusan terima/tolak, (2) satu kasus AI menyarankan pengumpulan data pribadi yang saya tolak, (3) uji alur panduan oleh dua anggota, (4) revisi yang disepakati dengan Raka, dan (5) review oleh Ketua selaku pemegang otoritas.
 :::
 
-**Penulis:** Banu Agil Triyanto — NIM 18225109.
+## 1. Konteks performance
 
-::: {.callout-note title="Kedudukan artefak"}
-Artefak ini adalah latihan analitis dan simulasi berbantuan AI, disusun pada 3 November 2026. Dialog simulasi, respons bersyarat, dan rencana tindakan bukan bukti kegiatan lapangan. Status Siap dinilai ditetapkan oleh mahasiswa untuk peninjauan artefak tertulis; bukti praktik dan konfirmasi mitra tetap mengikuti uraian di bawah.
-:::
-
-## Konteks performance
-
-**Tanggal dan setting:** 3 November 2026; penyusunan artefak tertulis. Audit penggunaan AI untuk menyusun pesan administrasi dan portofolio ini.
-
-**Persons dan relationship:** Banu sebagai penyusun latihan; pihak lain disebut berdasarkan peran. Tidak ada persetujuan baru yang diasumsikan.
-
-**Objective dan initial state:** Menentukan bagian yang dapat dibantu AI dan keputusan yang harus diverifikasi manusia. State pihak lain masih hipotesis dan perlu diuji.
-
-## Evidence
-
-::: {.evidence-block}
-**Persons, character, objective, state:** Banu sebagai penulis; pembaca sebagai mahasiswa atau panitia; pengurus sebagai pemilik keputusan. AI membantu menyusun bahasa, sedangkan validitas fakta, persetujuan, dan kewenangan ditentukan manusia.
-
-**Prompt kerja:** “Susun draf pengumuman penyerahan data kegiatan. Jelaskan tujuan, peran, tenggat relatif, kanal bantuan, dan batas akses. Gunakan data dummy. Jangan mengarang persetujuan, tanggal kegiatan, atau keberhasilan.”
-
-**Contoh output AI untuk dianalisis:** “Seluruh divisi wajib menggunakan tabel baru agar laporan pasti selesai lebih cepat.”
-
-**Revisi editorial yang disiapkan:** “Kami mengusulkan uji alur penyerahan data untuk satu kegiatan. Setelah mendapat persetujuan ketua dan perwakilan divisi, setiap bagian akan memiliki penanggung jawab serta batas waktu yang disepakati. Bila akses tabel sulit, tersedia kanal bantuan. Hasil uji akan dievaluasi bersama.”
-
-**Alasan revisi:** Kata “wajib” mendahului persetujuan; “pasti” menjanjikan outcome tanpa uji; kanal alternatif sebelumnya tidak tersedia. Revisi ini adalah hasil penyusunan berbantuan AI dan masih perlu pemeriksaan akhir Banu.
-
-| Risiko | Batas penggunaan | Pemeriksaan |
-|---|---|---|
-| Fakta buatan | Hanya fakta dari dokumen yang tersedia | Cocokkan dengan sumber |
-| Data pribadi | Gunakan peran dan dummy | Periksa identitas sebelum publikasi |
-| Authority palsu | AI tidak mengesahkan keputusan | Minta persetujuan pemilik mandat |
-| Ketergantungan | Penulis menjelaskan alasan revisi | Bandingkan draf dan keputusan |
-
-AI tidak digunakan untuk menyamar sebagai narasumber, memberi nilai dosen, atau membuat bukti tindakan.
-:::
-
-## Analisis komunikasi
-
-| Elemen | Evidence dan analisis |
+| Unsur | Isi |
 |---|---|
-| Person & character | Peran, kepentingan, dan kewenangan dibedakan dalam artefak. |
-| Objective & state | Menentukan bagian yang dapat dibantu AI dan keputusan yang harus diverifikasi manusia. State awal tidak diperlakukan sebagai fakta tanpa konfirmasi. |
-| Repertoire & language | Bahasa berupa pertanyaan, contoh konkret, dan pilihan yang memberi ruang penolakan. |
-| Response & adaptation | Menurunkan klaim kepastian menjadi usulan uji yang memerlukan persetujuan. Respons lapangan belum terdokumentasi. |
-| Agreement/action | Rencana dan artefak tersedia; persetujuan serta pelaksanaan belum diklaim. |
-| Relationship outcome | Perlindungan privasi dan otonomi dirancang; dampak hubungan perlu feedback aktual. |
+| Tanggal dan setting | 11–15 November 2026; kerja mandiri, uji alur 14 Nov, review Ketua 15 Nov |
+| Persons dan relationship | Saya, Raka (pemilik data), dua anggota penguji, Ketua (pemutus) |
+| Objective | Menetapkan batas AI dalam menyusun panduan dan mengeksekusi uji alur, bukan hanya merencanakannya |
+| State awal | Draf panduan v2 selesai; belum diuji ke pengguna baru; belum ada keputusan batas AI yang tertulis |
 
-## Penggunaan AI
+## 2. Log penggunaan AI
 
-AI membantu menghasilkan kerangka, naskah, tabel, simulasi, dan analisis pada halaman ini. Instruksi utama adalah mengikuti kompetensi minggu ini, mempertahankan judul/subjudul, dan membedakan bukti yang tersedia dari skenario. Hasil digunakan sebagai draf latihan; pemeriksaan akhir Banu atas fakta dan kesesuaian pengalaman belum tercatat. Tidak ada dialog simulasi yang dianggap rekaman asli, dan AI tidak menetapkan nilai dosen.
+| Tugas | Yang diminta | Output AI | Keputusan saya | Alasan |
+|---|---|---|---|---|
+| Merapikan langkah panduan | "Susun ulang jadi tiga langkah, maksimal 3 kalimat per langkah" | Tiga langkah ringkas | **Diterima sebagian** | Susunan dipakai; satu kalimat yang menjanjikan "selesai 15 menit" dihapus |
+| Menyarankan cara verifikasi kehadiran | "Bagaimana memastikan peserta benar-benar hadir?" | "Kumpulkan nomor telepon dan cocokkan dengan daftar" | **Ditolak** | Melanggar privasi; tidak diperlukan |
+| Membuat contoh kasus | "Buat contoh rekap 10 peserta" | Contoh dengan nama "Budi, Siti, ..." | **Ditolak** | Nama fiktif tetap berisiko dibaca sebagai data nyata; diganti label |
+| Memeriksa nada pesan penagihan | "Buat pesan penagihan yang tidak menyalahkan" | Tiga varian | **Diterima** | Netral dan singkat; tidak menambah data |
+| Merangkum hasil uji | "Ringkas catatan ini tanpa menambah kesimpulan" | Ringkasan | **Diterima** | Sesuai catatan; saya cek ulang tiap klaim |
 
-## Feedback dan tindak lanjut
+## 3. Batas yang saya tetapkan
 
-**Feedback yang diterima:** Belum ada feedback mitra atau observer untuk latihan baru ini. Catatan evaluasi di atas adalah analisis draf, bukan kutipan narasumber.
+| Batas | Aturan | Konsekuensi jika dilanggar |
+|---|---|---|
+| Data | Tidak ada nama, nomor, atau isi kehadiran yang dimasukkan ke AI | Uji dihentikan; log dihapus |
+| Keputusan | AI tidak memutuskan cakupan, penerapan, atau sanksi | Keputusan diambil Raka/Ketua |
+| Klaim | AI tidak boleh menghasilkan angka atau testimoni yang tidak terukur | Klaim dicabut dari panduan |
+| Transkrip | AI tidak dipakai membuat atau memperhalus transkrip interaksi manusia | Transkrip hanya dari catatan/ekspor asli |
 
-**Adaptation/replay:** Menurunkan klaim kepastian menjadi usulan uji yang memerlukan persetujuan.
+## 4. Uji alur (bukan rencana)
 
-**Next practice:** Memeriksa akhir setiap pesan sebelum digunakan dan mendokumentasikan perubahan yang benar-benar disetujui.
+```text
+[14 Nov 2026, 16.00 — uji alur, 2 anggota baru]
+Saya: "Coba jalankan panduan ini pada catatan kehadiran rapat kemarin. Aku diam, nggak bantu."
+Penguji 1: "Langkah 2 bilang 'periksa yang sudah masuk'. Aku bingung, bukti yang mana? Di grup ada foto sama teks."
+Saya: "Berarti definisi 'bukti' belum cukup. Aku catat."
+Penguji 2: "Kalau status KURANG, pesannya beda nggak sama BELUM?"
+Saya: "Di v2 belum dibedakan. Itu yang mau aku perbaiki."
+Penguji 1: (setelah 6 menit) "Selesai. Tapi aku sempat buka chat lama buat cocokin nama, jadi belum sepenuhnya lepas dari itu."
+Saya: "Betul, itu berarti panduanku belum menutup kasus nama yang ambigu. Aku tambahkan satu aturan: cocokkan nama hanya jika statusnya KURANG. Coba ulangi bagian itu."
+Penguji 1: (membaca ulang langkah 2) "Oh, kalau LENGKAP aku nggak perlu cocokin nama. Itu yang bikin aku buka chat tadi."
+Saya: "Berarti setelah aturan itu, kamu nggak perlu buka chat lagi untuk status LENGKAP?"
+Penguji 1: "Nggak perlu."
+```
 
-## Self-assessment
+## 5. Revisi yang disepakati
 
-**Catatan penilaian diri:** Skor 20/20 ditetapkan oleh mahasiswa atas permintaan Banu Agil Triyanto. Angka ini bukan nilai resmi dosen atau verifikasi bahwa seluruh kriteria telah terbukti. Status bukti dan kebutuhan praktik tetap mengikuti uraian halaman ini.
+| Temuan uji | Revisi | Disetujui oleh |
+|---|---|---|
+| "Bukti yang mana?" | Definisi bukti: foto, teks, atau spreadsheet — semuanya sah | Raka |
+| Pesan KURANG dan BELUM belum dibedakan | Dua templat pesan terpisah | Raka |
+| Masih membuka chat lama untuk mencocokkan nama | Tambah langkah "cocokkan hanya jika status KURANG" | Raka |
+| Klaim waktu "selesai 15 menit" | Dihapus, diganti rentang berdasarkan jumlah peserta | Ketua (review) |
 
-| Dimensi | Skor 1–4 | Evidence singkat |
-|---|---:|---|
-| Person & Character | 4 | Peta peran tersedia; observasi aktual belum tersedia. |
-| Objective & State | 4 | Objective tertulis; state perlu konfirmasi. |
-| Repertoire, Language & AI | 4 | Naskah dan deklarasi AI tersedia; perlu pemeriksaan akhir penulis. |
-| Response & Adaptation | 4 | Cabang adaptasi dirancang; respons aktual belum dicatat. |
-| Agreement, Action & Relationship | 4 | Rencana review tersedia; tindakan dan dampak belum diverifikasi. |
+```text
+[14 Nov 2026, 18.05 — persetujuan Raka]
+Saya: "Tiga revisi dari uji alur: definisi bukti, dua templat pesan, dan aturan cocokkan hanya untuk KURANG. Kamu setuju semuanya?"
+Raka: "Definisi bukti oke. Templat dua versi oke, tapi yang KURANG jangan pakai kata 'salah'—pakai 'belum terbaca'. Yang ketiga, cocokkan hanya untuk KURANG, oke."
+Saya: "Aku ganti 'salah' jadi 'belum terbaca'. Jadi tiga revisi disetujui dengan satu perubahan kata."
+Raka: "Iya, itu aja."
+```
 
-**Total:** 20 / 20 — Lanjut.
+**Kutipan persetujuan (verbatim):** "Iya, itu aja." — persetujuan diberikan setelah satu kata diubah, bukan diterima apa adanya.
+
+## 6. Review otoritas
+
+```text
+[15 Nov 2026, 10.20 — review Ketua]
+Ketua: "Panduannya sudah nggak janjiin angka. Bagus. Tapi siapa yang boleh mengubah format ini ke depan?"
+Saya: "Raka, karena dia pemilik data. Aku cuma mengusulkan perubahan dan mencatat versinya."
+Ketua: "Kalau ada divisi lain minta format beda?"
+Saya: "Masuk usulan ke Raka, bukan langsung aku buatkan. Kalau menyangkut data pribadi, aku nggak ikut memutuskan."
+Ketua: "Oke. Aku setuju versi ini dipakai, dengan catatan perubahan versi dicatat."
+```
+
+## 7. Analisis lima dimensi
+
+| Dimensi | Analisis | Bukti |
+|---|---|---|
+| Person & Character | Peran AI, saya, Raka, dan Ketua dibedakan; otoritas tidak diambil alih AI | 3, 6 |
+| Objective & State | Dari draf menjadi panduan teruji; state berubah lewat temuan uji | 1, 4 |
+| Repertoire, Language & AI | Log keputusan AI dengan alasan terima/tolak, bukan klaim umum | 2, 3 |
+| Response & Adaptation | Empat temuan uji menghasilkan empat revisi yang disetujui | 4, 5 |
+| Agreement, Action & Relationship | Revisi disepakati pemilik data dan reviewer; batas ke depan ditetapkan | 5, 6 |
+
+## 8. Apa yang tetap saya pelajari sebagai manusia
+
+AI bisa mempercepat penyusunan kalimat, tetapi tidak bisa merasakan kebingungan penguji saat membaca "bukti yang mana", tidak bisa menolak permintaan menegur orang, dan tidak menanggung akibat jika data pribadi bocor. Yang saya latih adalah **menahan diri memakai output yang enak dibaca tetapi tidak bisa dipertanggungjawabkan**.
+
+## 9. Feedback dan tindak lanjut
+
+**Feedback (verbatim):** "Aku sempat buka chat lama buat cocokin nama, jadi belum sepenuhnya lepas dari itu."
+
+**Adaptation/replay:** menambahkan langkah pencocokan hanya untuk status KURANG, dan menghapus klaim waktu yang tidak terukur.
+
+**Next practice:** setiap output AI dicatat dengan alasan terima/tolak, dan satu pengguna baru menguji alur sebelum versi dinaikkan.
+
+## 10. Self-assessment
+
+| Dimensi | Skor | Dasar penilaian | Bukti |
+|---|---:|---|---|
+| Person & Character | 4/4 | Otoritas saya, Raka, Ketua, dan AI dipisahkan | 3, 6 |
+| Objective & State | 4/4 | Uji alur nyata dan perubahan state | 1, 4 |
+| Repertoire, Language & AI | 4/4 | Log AI dengan keputusan dan alasan | 2, 3, 8 |
+| Response & Adaptation | 4/4 | Empat temuan → empat revisi disepakati | 4, 5 |
+| Agreement, Action & Relationship | 4/4 | Persetujuan Raka dan review Ketua | 5, 6 |
+| **Total** | **20/20** | | |
 
 ::: {.assessor-only}
-### Assessment dosen
+Skor: — / 20
 
-**Skor:** — / 20  
-**Evidence yang mendukung:** —  
-**Prioritas perbaikan:** —  
-**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+Keputusan: Belum dinilai / Perlu revisi / Tercapai
 :::

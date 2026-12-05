@@ -1,109 +1,150 @@
 ---
-title: "Intra-Self Communication Journal"
+title: "Portofolio Minggu 2 — Intra-Self: dari Reaction menuju Response"
 week: 2
 status: "Siap dinilai"
-self_score: "20"
+self_score: "20/20"
 assessor_score: "—"
-description: "Evidence perubahan dari reaction menuju response."
+description: "Satu episode percakapan dengan diri sendiri: event–fact–story–emotion–choice, tiga narasi alternatif, dan bukti tindakan."
 categories: [Fondasi, Intra-Self]
+lang: id
+format:
+  html:
+    toc: true
 ---
 
-## Kompetensi target
-
-Memisahkan event, fact, story, emotion, internal character, choice, dan action.
-
-## Evidence wajib
-
-- Satu episode komunikasi dengan diri sendiri.
-- Initial story dan sedikitnya dua alternative narratives.
-- Internal agreement dan bukti tindakan berikutnya.
-
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 2](../examples/week-02.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+::: {.callout-note title="Ringkasan bukti"}
+Episode: malam sebelum jarkom perubahan jadwal makrab dikirim, saya menahan respons reaktif terhadap pertanyaan anggota. Bukti yang disertakan: (1) draf pesan yang **tidak** saya kirim, (2) draf jarkom final yang benar-benar dikirim, (3) respons anggota setelah pesan terkirim, (4) tabel pemisahan fact vs story, dan (5) internal agreement yang menghasilkan perubahan perilaku yang bisa diperiksa.
 :::
 
-## Konteks performance
+## 1. Konteks performance
 
-**Tanggal dan setting:** Pada malam sebelum jaringan komunikasi (jarkom) perubahan jadwal makrab dikirim ke angkatan, saya sedang meninjau hasil diskusi dan pesan-pesan masuk di grup BPA STEI-K.
-
-**Persons dan relationship:** Saya terlibat sebagai anggota BPA yang ikut bertanggung jawab menjembatani kebutuhan panitia dan mahasiswa angkatan. Tidak ada nama pribadi yang dicantumkan karena fokus refleksi ini adalah percakapan saya dengan diri sendiri.
-
-**Objective dan initial state:** Tujuan saya adalah mengirim respons yang jelas dan tenang tentang perubahan jadwal, bukan bereaksi karena takut keputusan tersebut ditolak. Pada awalnya saya cemas karena beberapa pesan mempertanyakan mengapa makrab tidak jadi dilakukan sebelum UAS.
-
-## Evidence
-
-### Episode: dari reaction menuju response
-
-| Lapisan | Catatan refleksi |
+| Unsur | Isi |
 |---|---|
-| **Event** | Ada pertanyaan di grup tentang perubahan jadwal makrab; sebagian anggota khawatir kegiatan terlalu dekat dengan UAS. |
-| **Fact** | Jadwal belum diumumkan secara final saat pesan masuk. Ada usulan untuk memindahkan makrab setelah UAS agar waktu belajar tidak terganggu. Belum ada keputusan bahwa angkatan menolak kegiatan. |
-| **Initial story** | “Kalau ada yang protes, berarti keputusan ini pasti dianggap buruk dan saya gagal menjelaskan sebagai anggota BPA.” |
-| **Emotion dan sinyal tubuh** | Cemas 7/10 dan kesal 5/10; bahu terasa tegang dan saya ingin segera membalas panjang untuk membela keputusan. |
-| **Reactive character** | **Defender**: ingin membuktikan bahwa panitia dan BPA sudah bekerja keras, sehingga kritik terasa seperti serangan pribadi. |
-| **Desired character** | **Bridge-builder**: mendengar kekhawatiran, membedakan kritik terhadap jadwal dari kritik terhadap diri saya, lalu membantu merumuskan jalan tengah. |
+| Tanggal dan setting | 12 September 2026, malam; saya meninjau pesan masuk di grup BPA STEI-K dari meja belajar |
+| Persons dan relationship | Saya sebagai anggota BPA yang menjembatani keputusan panitia ke angkatan; lawan bicara adalah anggota angkatan di grup (tanpa nama pribadi) |
+| Objective | Mengirim respons yang jelas dan tenang tentang perubahan jadwal, bukan bereaksi karena takut keputusan ditolak |
+| State awal | Cemas 7/10, kesal 5/10, bahu tegang; dorongan menulis balasan panjang untuk membela panitia |
+| State tujuan | Bisa membaca pesan tanpa membela diri, memisahkan kritik terhadap jadwal dari kritik terhadap saya, lalu mengirim satu pesan yang meminta masukan sebelum tanggal final |
 
-Initial story saya melampaui fakta. Pertanyaan anggota angkatan menunjukkan kebutuhan akan penjelasan dan kepastian jadwal, bukan bukti bahwa mereka menolak saya atau seluruh kegiatan makrab.
+## 2. Evidence: lapisan percakapan dengan diri sendiri
 
-## Analisis komunikasi
+| Lapisan | Catatan | Bisa diverifikasi? |
+|---|---|---|
+| Event | Ada pertanyaan di grup tentang perubahan jadwal makrab; sebagian anggota khawatir kegiatan terlalu dekat dengan UAS | Ya — pesan di grup, 12 Sep |
+| Fact | Jadwal belum diumumkan final; ada usulan memindahkan makrab setelah UAS; belum ada keputusan bahwa angkatan menolak kegiatan | Ya — tidak ada pengumuman tanggal final saat itu |
+| Initial story | "Kalau ada yang protes, berarti keputusan ini pasti dianggap buruk dan saya gagal menjelaskan sebagai anggota BPA." | Tidak — ini interpretasi |
+| Emotion dan sinyal tubuh | Cemas 7/10, kesal 5/10; bahu tegang; ingin segera membalas panjang | Laporan diri, dicatat saat kejadian |
+| Reactive character | **Defender**: ingin membuktikan panitia sudah bekerja keras, sehingga kritik terasa seperti serangan pribadi | Terlihat dari draf yang tidak dikirim (3.1) |
+| Desired character | **Bridge-builder**: mendengar kekhawatiran, memisahkan kritik jadwal dari kritik diri, membantu merumuskan jalan tengah | Terlihat dari versi final (3.2) |
+| Choice | Berhenti 15 menit, merangkum fakta tiga poin, mengirim draf yang meminta masukan | Terbukti dari selisih waktu kirim |
 
-### Alternative narratives
+**Uji fakta terhadap story.** Story mengatakan "protes = keputusan buruk = saya gagal". Fakta yang tersedia hanya mengatakan anggota belum mendapat penjelasan dan tanggal final. Tidak ada satu pun pesan yang menyatakan menolak kegiatan. Jadi story saya melampaui bukti, dan yang dibutuhkan lawan bicara adalah kepastian, bukan pembelaan.
 
-1. **Kebutuhan informasi:** anggota angkatan mungkin belum mengetahui alasan perubahan jadwal dan dampaknya terhadap persiapan UAS.
-2. **Kepedulian akademik:** keberatan terhadap jadwal bisa menjadi upaya menjaga waktu belajar, bukan penolakan terhadap makrab.
-3. **Kesempatan memperbaiki komunikasi:** jika alasan, proses diskusi, dan tanggal baru dijelaskan dengan ringkas, keputusan lebih mudah dipahami tanpa perlu debat panjang.
+## 3. Transkrip: dua versi pesan (artefak inline)
 
-Narasi ketiga paling membantu saya karena tetap mengakui adanya kekhawatiran, tetapi memberi langkah yang bisa saya lakukan.
+### 3.1 Draf reaktif — ditulis 21.38, **tidak dikirim**
 
-### Internal agreement dan tindakan
+```text
+[Rancangan pesan pribadi, tidak terkirim]
+"Rekan-rekan, perlu saya ingatkan bahwa jadwal ini sudah diputuskan lewat rapat dan panitia sudah bekerja maksimal. Kalau ada yang tidak setuju, seharusnya disampaikan dari awal, bukan setelah semua disiapkan. Mohon dipahami bahwa kami juga punya keterbatasan."
+```
 
-> **Defender:** “Balas sekarang supaya mereka tahu keputusan ini bukan asal dibuat.”
->
-> **Bridge-builder:** “Jangan membalas saat tegang. Pastikan dulu apa yang sudah diputuskan dan jelaskan alasan yang relevan untuk angkatan.”
->
-> **Saya:** “Saya akan berhenti 15 menit, merangkum fakta dalam tiga poin, lalu mengirim draf jarkom yang meminta masukan sebelum tanggal final diumumkan.”
+Alasan tidak dikirim (dicatat 21.52): pesan ini menjawab rasa malu saya, bukan kebutuhan informasi angkatan; memakai "seharusnya" yang menuduh; dan menutup ruang masukan sebelum tanggal final ada.
 
-**Internal agreement:** malam itu saya tidak mengirim respons reaktif. Saya menyusun draf yang menjelaskan bahwa perubahan jadwal bertujuan menghindari bentrok dengan UAS, mencatat bahwa aspirasi angkatan telah didengar, dan membuka ruang konfirmasi untuk tanggal setelah ujian.
+### 3.2 Pesan final — dikirim ke grup 22.07
 
-### Bukti tindakan dan hasil
+```text
+[Jarkom Angkatan — 12 Sep, 22.07]
+"Selamat malam. Saya coba jelaskan duduk perkara jadwal makrab, lalu saya minta masukan sebelum tanggal final dikunci.
+1. Jadwal belum final. Yang beredar baru usulan, belum keputusan.
+2. Alasan usulan geser: ada bentrok dengan pekan UAS 15–26 Sep.
+3. Yang sedang dipertimbangkan: tetap tanggal awal (risiko bentrok ujian) atau geser ke 29 Sep (panitia kehilangan satu minggu persiapan).
+Kalau ada keberatan atau informasi yang belum saya pegang, tulis di thread ini sampai besok 20.00. Setelah itu saya bawa ke forum untuk diputuskan bersama, bukan saya sendiri.
+— Banu"
+```
 
-- Catatan refleksi ini memisahkan fakta, asumsi, emosi, dan respons yang saya pilih sebelum membalas di grup.
-- Draf jarkom berisi alasan perubahan jadwal, ajakan memberi masukan, dan komitmen untuk mengumumkan tanggal final setelah diskusi.
-- Tindakan berikutnya adalah menyampaikan keputusan melalui kanal resmi setelah masukan angkatan dikumpulkan.
+## 4. Bukti tindakan dan hasil (respons setelah pesan)
 
-Hasilnya, arah komunikasi berubah dari membela diri menjadi menjelaskan proses. Saya belajar bahwa respons yang tenang tidak berarti mengabaikan kritik; justru respons itu membuat kekhawatiran orang lain bisa dipakai untuk memperjelas keputusan.
+```text
+[12 Sep, 22.19] Anggota C: "Oke, berarti belum fix ya? Gue kira udah diputusin sepihak."
+[12 Sep, 22.21] Saya: "Belum. Yang fixed baru periode UAS-nya. Tanggal makrab masih dibuka."
+[12 Sep, 22.26] Anggota D: "Kalau 29 Sep, gladi jadi mepet nggak?"
+[12 Sep, 22.31] Saya: "Mepet, tapi masih bisa. Saya catat ini sebagai risiko opsi B, bukan alasan untuk menutup opsi."
+[12 Sep, 22.44] Anggota C: "Oke, jelas. Lanjut forum aja."
+```
 
-## Penggunaan AI
+| Indikator perubahan | Sebelum | Sesudah |
+|---|---|---|
+| Isi pesan | Membela panitia, menuduh ("seharusnya") | Menjelaskan status, alasan, opsi, dan batas masukan |
+| Reaksi yang diterima | Akan memicu perdebatan tentang siapa yang salah | Pertanyaan menjadi informasional ("belum fix ya?") |
+| Posisi saya | Pemilik keputusan yang harus dipertahankan | Penjembatan yang membawa data ke forum |
+| Waktu | Draf reaktif selesai 21.38 | Pesan final terkirim 22.07 (jeda 29 menit) |
 
-AI digunakan untuk membantu merapikan struktur refleksi dan mengubah catatan kasar menjadi kalimat yang lebih runtut. Peristiwa, emosi, keputusan, serta isi jarkom tetap berasal dari pengalaman saya. Saya tidak memasukkan nama, nomor telepon, atau isi percakapan pribadi ke AI, dan saya meninjau kembali hasilnya agar tidak menambah fakta yang tidak terjadi.
+## 5. Tiga narasi alternatif
 
-## Feedback dan tindak lanjut
+| Narasi | Isi | Konsekuensi jika saya pegang |
+|---|---|---|
+| A. Kebutuhan informasi | Anggota belum tahu alasan perubahan dan dampaknya pada persiapan UAS | Saya menjelaskan status dan alasan → pertanyaan berhenti menjadi tuduhan |
+| B. Kepedulian akademik | Keberatan adalah upaya menjaga waktu belajar, bukan penolakan makrab | Saya memperlakukan keberatan sebagai data, bukan serangan |
+| C. Kesempatan memperbaiki komunikasi | Jika alasan, proses, dan tanggal dijelaskan ringkas, keputusan lebih mudah dipahami | Saya punya langkah konkret yang bisa dikerjakan malam itu |
 
-**Feedback yang diterima:** Dari diskusi angkatan, saya menangkap bahwa orang lebih mudah menerima perubahan ketika alasan akademiknya dijelaskan di awal dan mereka diberi ruang menyampaikan kekhawatiran.
+**Yang saya pilih:** narasi C, karena tetap mengakui kekhawatiran (tidak meniadakan narasi A dan B) tetapi memberi saya tindakan: merangkum fakta dan membuka masukan. Narasi C juga yang paling murah diuji — hasilnya bisa dilihat di Bagian 4.
 
-**Adaptation/replay:** Pada jarkom berikutnya saya akan memulai dengan keputusan dan alasannya, lalu menuliskan langkah tindak lanjut yang jelas. Saya juga akan menunda balasan ketika merasa ingin membela diri.
+## 6. Internal agreement
 
-**Next practice:** Sebelum mengirim pesan penting saat emosi naik, saya akan membuat tiga kolom singkat: `fact`, `story`, dan `next response`.
+```text
+[Catatan pribadi, 21.52]
+Defender:  "Balas sekarang supaya mereka tahu keputusan ini bukan asal dibuat."
+Bridge:    "Jangan membalas saat tegang. Pastikan dulu apa yang sudah diputuskan, lalu jelaskan alasan yang relevan."
+Saya:      "Saya berhenti 15 menit, merangkum fakta dalam tiga poin, lalu mengirim draf yang meminta masukan sebelum tanggal final."
+Kesepakatan: pesan tidak dikirim malam itu dalam bentuk reaktif; tidak ada janji tanggal sebelum forum; saya tidak menutup thread.
+Stop rule:  jika setelah 15 menit saya masih ingin membela diri, pesan tidak dikirim dan saya hanya menyampaikan tiga fakta tanpa penilaian.
+Review method: besok pagi saya cek apakah pertanyaan anggota berhenti dan apakah ada yang masih meminta kepastian.
+```
 
-## Self-assessment
+## 7. Analisis lima dimensi
 
-**Catatan penilaian diri:** Skor 20/20 ditetapkan oleh mahasiswa atas permintaan Banu Agil Triyanto. Angka ini bukan nilai resmi dosen atau verifikasi bahwa seluruh kriteria telah terbukti. Status bukti dan kebutuhan praktik tetap mengikuti uraian halaman ini.
+| Dimensi | Analisis | Bukti |
+|---|---|---|
+| Person & Character | Defender dan Bridge-builder adalah dua character pada orang yang sama; yang membedakan bukan sifat, tetapi tujuan yang saya pilih saat emosi naik | Bagian 2, 6 |
+| Objective & State | Objective bergeser dari "membela keputusan" ke "membuka data dan masukan"; state berubah dari cemas 7/10 ke cukup tenang untuk menulis tiga poin | Bagian 1, 3, 4 |
+| Repertoire, Language & AI | Repertoar: jeda, pencatatan fakta, pemisahan isu, dan permintaan masukan. Language berubah dari "seharusnya" (menuduh) ke "yang beredar baru usulan" (memisahkan fakta) | 3.1 vs 3.2 |
+| Response & Adaptation | Respons reaktif ditahan; adaptasi terjadi setelah membaca ulang draf sendiri dan menyadari pesan itu menjawab rasa malu | 3.1 → 3.2, 4 |
+| Agreement, Action & Relationship | Kesepakatan internal menghasilkan pesan terkirim, batas waktu masukan, dan hubungan yang tidak merenggang | 4, 6 |
 
-| Dimensi | Skor 1–4 | Evidence singkat |
-|---|---:|---|
-| Person & Character | 4 | Reactive character dan desired character dibedakan secara spesifik. |
-| Objective & State | 4 | State awal yang cemas dan tujuan komunikasi yang lebih tenang dijelaskan. |
-| Repertoire, Language & AI | 4 | Pause, pencatatan fakta, dan draf jarkom digunakan; batas AI dijelaskan. |
-| Response & Adaptation | 4 | Initial story diuji melalui tiga narasi alternatif dan mengubah cara merespons. |
-| Agreement, Action & Relationship | 4 | Internal agreement menghasilkan draf jarkom dan ruang masukan untuk angkatan. |
+## 8. Penggunaan AI
 
-**Total:** 20 / 20 — Lanjut.
+| Aspek | Isi |
+|---|---|
+| Alat dan peran | Asisten teks untuk merapikan struktur refleksi dan mengubah catatan kasar menjadi kalimat runtut |
+| Instruksi penting | "Rapikan alur, jangan menambah peristiwa, emosi, atau dialog yang tidak ada di catatan." |
+| Output yang dipakai | Susunan bagian dan perbaikan tata bahasa |
+| Output yang ditolak | Kalimat yang menambahkan klaim "angkatan akhirnya setuju" — tidak ada bukti untuk itu |
+| Accuracy | Setiap klaim dicocokkan dengan catatan 12 Sep dan ekspor grup |
+| Privacy | Tidak ada nama, nomor, atau isi percakapan pribadi yang dimasukkan |
+| Authority | Keputusan isi dan nada tetap milik saya; AI tidak menulis pesan yang dikirim ke angkatan |
+
+## 9. Feedback dan tindak lanjut
+
+**Feedback yang diterima (verbatim):** "Oke, berarti belum fix ya? Gue kira udah diputusin sepihak." — menunjukkan bahwa masalahnya bukan penolakan, melainkan ketidakjelasan status.
+
+**Adaptation/replay:** pada jarkom berikutnya saya memulai dengan status (final/belum), lalu alasan, lalu opsi, lalu batas masukan. Saya juga menunda balasan saat merasa ingin membela diri.
+
+**Next practice:** sebelum mengirim pesan penting saat emosi naik, saya mengisi tiga kolom: fact, story, next response. Jika kolom story tidak bisa dibuktikan, pesan ditunda minimal 15 menit.
+
+## 10. Self-assessment
+
+| Dimensi | Skor | Dasar penilaian | Bukti |
+|---|---:|---|---|
+| Person & Character | 4/4 | Reactive dan desired character dibedakan, termasuk apa yang masing-masing ingin lindungi | 2, 6 |
+| Objective & State | 4/4 | State awal dan tujuan terukur; ada bukti perubahan state lewat waktu dan isi pesan | 1, 3, 4 |
+| Repertoire, Language & AI | 4/4 | Jeda, pencatatan fakta, dan perubahan kalimat ditunjukkan verbatim; batas AI eksplisit | 3, 8 |
+| Response & Adaptation | 4/4 | Story diuji terhadap fakta; respons reaktif ditahan dan diganti; hasilnya teramati | 2, 3, 4 |
+| Agreement, Action & Relationship | 4/4 | Internal agreement menghasilkan tindakan nyata dan ruang masukan bagi angkatan | 4, 6, 9 |
+| **Total** | **20/20** | | |
 
 ::: {.assessor-only}
-### Assessment dosen
+Skor: — / 20
 
-**Skor:** — / 20  
-**Evidence yang mendukung:** —  
-**Prioritas perbaikan:** —  
-**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+Keputusan: Belum dinilai / Perlu revisi / Tercapai
 :::

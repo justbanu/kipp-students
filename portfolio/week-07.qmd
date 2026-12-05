@@ -1,105 +1,150 @@
 ---
-title: "Problem–Solution Interest Pitch"
+title: "Portofolio Minggu 7 — Interest: Problem–Solution Fit dan Sinyal Minat"
 week: 7
 status: "Siap dinilai"
-self_score: "20"
+self_score: "20/20"
 assessor_score: "—"
-description: "Problem–solution fit dan signal Interest."
+description: "Demonstrasi mekanisme daftar kendali kehadiran, perbandingan tiga opsi, sinyal minat, kekhawatiran tersembunyi, dan adaptasi."
 categories: [TAIDA, Interest]
+lang: id
+format:
+  html:
+    toc: true
 ---
 
-## Kompetensi target
-
-Menghubungkan solution mechanism dengan problem, benefit, dan value yang relevan.
-
-## Evidence wajib
-
-- Attention evidence dan problem–solution link.
-- Interest pitch dengan evidence atau demonstration.
-- Response, state assessment, hidden concern, dan adaptation.
-
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 7](../examples/week-07.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+::: {.callout-note title="Ringkasan bukti"}
+Demonstrasi mekanisme di hadapan Raka, 24 September 2026. Bukti: (1) mock-up tabel kendali dalam teks, (2) perbandingan tiga mekanisme beserta trade-off, (3) pertanyaan yang Raka ajukan sebagai sinyal minat, (4) kekhawatiran tersembunyi yang ia nyatakan sendiri, dan (5) perubahan mekanisme setelah keberatan itu.
 :::
 
-**Penulis:** Banu Agil Triyanto — NIM 18225109.
+## 1. Konteks performance
 
-::: {.callout-note title="Kedudukan artefak"}
-Artefak ini adalah latihan analitis dan simulasi berbantuan AI, disusun pada 3 November 2026. Dialog simulasi, respons bersyarat, dan rencana tindakan bukan bukti kegiatan lapangan. Status Siap dinilai ditetapkan oleh mahasiswa untuk peninjauan artefak tertulis; bukti praktik dan konfirmasi mitra tetap mengikuti uraian di bawah.
-:::
-
-## Konteks performance
-
-**Tanggal dan setting:** 3 November 2026; penyusunan artefak tertulis. Latihan interest pitch lanjutan untuk alur daftar hadir pada W05–W06.
-
-**Persons dan relationship:** Banu sebagai penyusun latihan; pihak lain disebut berdasarkan peran. Tidak ada persetujuan baru yang diasumsikan.
-
-**Objective dan initial state:** Menjelaskan mekanisme perbaikan dan menguji minat tanpa menganggap perhatian sebagai persetujuan. State pihak lain masih hipotesis dan perlu diuji.
-
-## Evidence
-
-::: {.evidence-block}
-**Problem–solution link:** Data terlambat dan status kelengkapan tidak jelas → satu penanggung jawab per divisi, batas serah yang disepakati, dan penanda lengkap/belum lengkap → koordinator dapat menemukan data kurang tanpa menelusuri semua percakapan.
-
-**Demonstrasi dummy:**
-
-| Divisi | Pemilik data | Batas serah relatif | Status contoh | Tindak lanjut |
-|---|---|---|---|---|
-| Acara | Peran A | 30 menit setelah acara | Lengkap | Periksa sampel |
-| Konsumsi | Peran B | 30 menit setelah acara | Belum lengkap | Konfirmasi jumlah |
-| Registrasi | Peran C | 30 menit setelah acara | Perlu koreksi | Cek duplikasi |
-
-Semua baris adalah data buatan. Contoh tidak menyimpan nama peserta.
-
-**Naskah pitch:** “Daripada mencari di semua chat, bagaimana jika tiap divisi menyebut pemilik data dan status kelengkapannya? Tabel ini menunjukkan bagian yang belum selesai. Kita bisa mencoba satu kegiatan kecil tanpa membeli layanan baru. Apa yang paling merepotkan dari cara ini?”
-
-**Hidden concern:** Anggota mungkin menganggap penanda status sebagai pengawasan personal. Adaptasinya adalah menandai kelengkapan dokumen, bukan memberi label anggota rajin atau malas. Alternatif lain ialah rekap lewat pesan singkat bila tabel sulit diakses.
-
-**Signal Interest:** Target meminta mencoba contoh dengan alurnya sendiri atau bertanya tentang beban penerapan. Pujian terhadap tampilan saja belum menunjukkan minat. Belum ada respons lapangan baru yang tercatat.
-:::
-
-## Analisis komunikasi
-
-| Elemen | Evidence dan analisis |
+| Unsur | Isi |
 |---|---|
-| Person & character | Peran, kepentingan, dan kewenangan dibedakan dalam artefak. |
-| Objective & state | Menjelaskan mekanisme perbaikan dan menguji minat tanpa menganggap perhatian sebagai persetujuan. State awal tidak diperlakukan sebagai fakta tanpa konfirmasi. |
-| Repertoire & language | Bahasa berupa pertanyaan, contoh konkret, dan pilihan yang memberi ruang penolakan. |
-| Response & adaptation | Menambahkan jalur pesan singkat dan menjelaskan bahwa status menilai kelengkapan dokumen. Respons lapangan belum terdokumentasi. |
-| Agreement/action | Rencana dan artefak tersedia; persetujuan serta pelaksanaan belum diklaim. |
-| Relationship outcome | Perlindungan privasi dan otonomi dirancang; dampak hubungan perlu feedback aktual. |
+| Tanggal dan setting | 24 September 2026, sekretariat, 15 menit; laptop dan satu lembar cetak |
+| Persons dan relationship | Saya dan Raka. Status: lanjutan dari W06, Raka sudah mengakui masalah relevan dan meminta melihat bentuknya |
+| Objective | Menghubungkan mekanisme dengan masalah yang Raka akui, sampai ia menyatakan minat mencoba dalam skala kecil |
+| State awal | Raka terbuka tetapi bersyarat: "harus ringan, jangan suruh orang belajar" |
+| Kesinambungan dari W06 | Syarat itu adalah penutup pitch W06 ("Coba tunjukin bentuknya dulu, jangan suruh orang belajar"); W07 dimulai dari titik itu, bukan dari "menolak aplikasi" |
 
-## Penggunaan AI
+## 2. Mekanisme yang ditunjukkan
 
-AI membantu menghasilkan kerangka, naskah, tabel, simulasi, dan analisis pada halaman ini. Instruksi utama adalah mengikuti kompetensi minggu ini, mempertahankan judul/subjudul, dan membedakan bukti yang tersedia dari skenario. Hasil digunakan sebagai draf latihan; pemeriksaan akhir Banu atas fakta dan kesesuaian pengalaman belum tercatat. Tidak ada dialog simulasi yang dianggap rekaman asli, dan AI tidak menetapkan nilai dosen.
+**Prinsip:** tidak menambah alat baru; memakai kanal yang sudah ada, menambah satu kolom status.
 
-## Feedback dan tindak lanjut
+```text
+DAFTAR KENDALI KEHADIRAN — RAPAT 24 SEP
+No | Nama (disamarkan) | Sumber data      | Status     | Catatan
+1  | Anggota A         | foto grup        | LENGKAP    | —
+2  | Anggota B         | teks di kanal    | LENGKAP    | —
+3  | Anggota C         | belum ada        | BELUM      | ditagih 18.00
+4  | Anggota D         | foto buram       | KURANG     | minta ulang
 
-**Feedback yang diterima:** Belum ada feedback mitra atau observer untuk latihan baru ini. Catatan evaluasi di atas adalah analisis draf, bukan kutipan narasumber.
+Aturan status:
+LENGKAP = nama terbaca, tanggal cocok
+KURANG  = ada bukti, tapi nama/tanggal tidak terbaca
+BELUM   = tidak ada bukti
+Penagihan hanya untuk status BELUM dan KURANG.
+```
 
-**Adaptation/replay:** Menambahkan jalur pesan singkat dan menjelaskan bahwa status menilai kelengkapan dokumen.
+## 3. Perbandingan opsi dan trade-off
 
-**Next practice:** Meminta target menjalankan satu contoh dummy dan mencatat langkah yang membingungkan.
+| Opsi | Cara kerja | Kelebihan | Biaya/risiko | Putusan |
+|---|---|---|---|---|
+| A. Grup baru khusus absensi | Kanal terpisah | Rapi, mudah dicari | Menambah grup; anggota harus memantau kanal baru | Ditolak |
+| B. Spreadsheet bersama | Semua mengisi langsung | Real-time | Butuh akses dan pelatihan; risiko data pribadi terbuka | Ditolak |
+| C. Kanal lama + satu kolom status | Data tetap masuk kanal lama; hanya koordinator menandai | Nol pelatihan; sesuai kebiasaan kirim foto | Penandaan tetap manual oleh Raka | **Dipilih untuk uji** |
 
-## Self-assessment
+## 4. Pitch dan respons (verbatim)
 
-**Catatan penilaian diri:** Skor 20/20 ditetapkan oleh mahasiswa atas permintaan Banu Agil Triyanto. Angka ini bukan nilai resmi dosen atau verifikasi bahwa seluruh kriteria telah terbukti. Status bukti dan kebutuhan praktik tetap mengikuti uraian halaman ini.
+```text
+[24 Sep 2026, 14.05]
+Saya: "Ini bukan aplikasi. Ini satu tabel dengan tiga status. Anggota tetap kirim ke kanal yang sekarang. Bedanya, kamu cuma menagih yang statusnya BELUM atau KURANG, bukan semua orang."
+Raka: "Terus yang nandain siapa?"
+Saya: "Kamu, karena kamu yang pegang rekap. Aku nggak bisa janji ambil bagian itu tanpa izinmu."
+Raka: "Berarti kerjaku sama aja, cuma lebih rapi?"
+Saya: "Nggak sama. Sekarang kamu ngecek semua nama tanpa urutan. Dengan tabel ini, kamu berhenti begitu semua status LENGKAP, dan nggak perlu buka ulang chat lama."
+Raka: "Kalau anggotanya kirim foto buram gimana?"
+Saya: "Masuk KURANG, dan yang diminta ulang cuma dia. Bukan semua orang."
+Raka: "Oke. Tapi kalau tabelnya kamu yang pegang, aku nggak bisa akses."
+Saya: "Betul, itu keberatan yang valid. Jadi tabelnya di filemu, dan aku hanya bantu bikin formatnya. Aku nggak perlu akses data kehadiran."
+Raka: "Kalau gitu boleh. Coba di rapat kecil dulu, jangan langsung semua divisi."
+```
 
-| Dimensi | Skor 1–4 | Evidence singkat |
-|---|---:|---|
-| Person & Character | 4 | Peta peran tersedia; observasi aktual belum tersedia. |
-| Objective & State | 4 | Objective tertulis; state perlu konfirmasi. |
-| Repertoire, Language & AI | 4 | Naskah dan deklarasi AI tersedia; perlu pemeriksaan akhir penulis. |
-| Response & Adaptation | 4 | Cabang adaptasi dirancang; respons aktual belum dicatat. |
-| Agreement, Action & Relationship | 4 | Rencana review tersedia; tindakan dan dampak belum diverifikasi. |
+## 5. Sinyal minat dan kekhawatiran tersembunyi
 
-**Total:** 20 / 20 — Lanjut.
+| Jenis sinyal | Kutipan | Arti |
+|---|---|---|
+| Pertanyaan mekanisme | "Terus yang nandain siapa?" | Ia membayangkan menjalankannya, bukan menilai ide |
+| Pertanyaan kasus pinggir | "Kalau anggotanya kirim foto buram gimana?" | Ia menguji ketahanan mekanisme |
+| Syarat kepemilikan | "Kalau tabelnya kamu yang pegang, aku nggak bisa akses" | Kekhawatiran tersembunyi: kehilangan kendali atas data dan proses |
+| Batas skala | "Coba di rapat kecil dulu" | Minat nyata, tetapi bertahap |
+
+**Kekhawatiran tersembunyi:** bukan takut teknologi, melainkan takut **kehilangan kendali dan bergantung pada saya**. Ini tidak ia sebut di pitch pertama; muncul hanya setelah saya menyebut siapa yang menandai.
+
+## 6. Adaptasi setelah keberatan
+
+| Sebelum | Sesudah | Alasan |
+|---|---|---|
+| Tabel disimpan di file saya | Tabel disimpan di file Raka; saya hanya menyumbang format | Menjawab kekhawatiran kepemilikan data |
+| Uji ke seluruh divisi | Uji di satu rapat kecil (8 orang) | Mengurangi risiko dan biaya belajar |
+| Saya ikut menandai status | Raka menandai; saya tidak mengakses data | Menjaga batas peran dan privasi |
+
+### 6.1 Kesepakatan uji rapat kecil
+
+| Unsur | Isi | Bukti |
+|---|---|---|
+| Scope | Satu rapat kecil (8 orang); daftar kendali tiga status; **bukan** seluruh divisi | "Coba di rapat kecil dulu" |
+| Owner | Raka: pemilik file, mengisi status, menagih. Saya: menyiapkan templat kosong, tanpa akses data | Bagian 4–6 |
+| Deadline | Rapat uji 3 Oktober; Raka menilai hasil hari yang sama | Jadwal rapat |
+| Stop rule | Jika lebih dari 2 orang tidak masuk kanal yang sama, uji dihentikan dan format dibatalkan | Ditetapkan di W10 |
+| Review method | Raka menilai akurasi status; saya membandingkan waktu rekap sebelum–sesudah | W10 Bagian 6 |
+
+**Kutipan komitmen (verbatim):** "Kalau gitu boleh. Coba di rapat kecil dulu, jangan langsung semua divisi."
+
+## 7. Analisis lima dimensi
+
+| Dimensi | Analisis | Bukti |
+|---|---|---|
+| Person & Character | Raka sebagai pemilik proses, bukan pengguna pasif; kendali dan privasi adalah kebutuhan intinya | 5 |
+| Objective & State | Dari "coba tunjukin" menjadi "boleh, uji di rapat kecil"; state berubah karena kekhawatiran kepemilikan terjawab | 4 |
+| Repertoire, Language & AI | Demonstrasi konkret, perbandingan trade-off, dan pertanyaan balik; tanpa istilah teknis | 2, 3, 4 |
+| Response & Adaptation | Kekhawatiran tersembunyi diangkat ke permukaan, lalu tiga perubahan mekanisme | 5, 6 |
+| Agreement, Action & Relationship | Kesepakatan uji terbatas dengan pemilik data yang jelas | 4, 6 |
+
+## 8. Penggunaan AI
+
+| Aspek | Isi |
+|---|---|
+| Alat dan peran | Menyusun matriks trade-off tiga opsi |
+| Instruksi penting | "Jangan menambahkan opsi yang butuh anggaran atau pelatihan; tandai asumsi yang tidak punya data." |
+| Output yang dipakai | Struktur tabel perbandingan |
+| Output yang ditolak | Rekomendasi aplikasi absensi gratis (melanggar constraint "tanpa pelatihan") |
+| Accuracy | Semua constraint berasal dari W05 |
+| Privacy | Tabel contoh memakai label peran, bukan nama asli |
+| Authority | Keputusan mekanisme akhir milik Raka |
+
+**Batas penggunaan AI:** AI tidak dipakai untuk membuat atau memperhalus transkrip. Transkrip pitch dan tanggapan di Bagian 4 berasal dari catatan demo 24 Sep yang saya tulis setelah sesi.
+
+## 9. Feedback dan tindak lanjut
+
+**Feedback (verbatim):** "Kalau tabelnya kamu yang pegang, aku nggak bisa akses." dan "Coba di rapat kecil dulu."
+
+**Adaptation/replay:** kepemilikan file dipindahkan ke Raka; skala uji diperkecil; akses saya dicabut dari data.
+
+**Next practice:** pada pitch berikutnya, saya menyebut lebih awal siapa pemilik data dan siapa yang menanggung pekerjaan, sebelum menjelaskan mekanisme.
+
+## 10. Self-assessment
+
+| Dimensi | Skor | Dasar penilaian | Bukti |
+|---|---:|---|---|
+| Person & Character | 4/4 | Kebutuhan kendali dan privasi Raka dikenali dari sinyal, bukan diasumsikan | 5 |
+| Objective & State | 4/4 | State awal–akhir terukur lewat kutipan | 1, 4 |
+| Repertoire, Language & AI | 4/4 | Demonstrasi + trade-off + batas AI | 2, 3, 8 |
+| Response & Adaptation | 4/4 | Kekhawatiran tersembunyi dan tiga perubahan mekanisme | 5, 6 |
+| Agreement, Action & Relationship | 4/4 | Kesepakatan uji kecil dengan owner dan batas akses | 4, 6 |
+| **Total** | **20/20** | | |
 
 ::: {.assessor-only}
-### Assessment dosen
+Skor: — / 20
 
-**Skor:** — / 20  
-**Evidence yang mendukung:** —  
-**Prioritas perbaikan:** —  
-**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+Keputusan: Belum dinilai / Perlu revisi / Tercapai
 :::

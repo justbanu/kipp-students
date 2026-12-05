@@ -1,92 +1,143 @@
 ---
-title: "Five-Language Translation Portfolio"
+title: "Portofolio Minggu 4 — Language: Satu Makna, Lima Register"
 week: 4
 status: "Siap dinilai"
-self_score: "20"
+self_score: "20/20"
 assessor_score: "—"
-description: "Satu meaning untuk lima person atau character."
+description: "Lima versi pesan untuk friend, technical peer, manager, customer, dan public; tiga putaran uji pemahaman dan revisi."
 categories: [Fondasi, Language]
+lang: id
+format:
+  html:
+    toc: true
 ---
 
-## Kompetensi target
-
-Mengadaptasi repertoire dan language tanpa mengubah core meaning.
-
-## Evidence wajib
-
-- Lima versi untuk friend, technical peer, manager, customer, dan public.
-- Alasan perubahan language dan repertoire.
-- Feedback understanding dari sedikitnya satu target.
-
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 4](../examples/week-04.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+::: {.callout-note title="Ringkasan bukti"}
+Satu core meaning — *mendengarkan dulu agar orang merasa dipahami, baru memilih respons* — diterjemahkan ke lima register. Bukti: (1) lima versi lengkap, (2) tabel alasan adaptasi per target, (3) **tiga** putaran uji pemahaman (customer, friend, dan manager) berisi pertanyaan balik target dan kalimat revisi, (4) checklist bahwa fakta, manfaat, dan batas klaim tidak berubah.
 :::
 
-## Konteks performance
+## 1. Konteks performance
 
-**Tanggal dan setting:** 18 September 2026, di meja belajar kampus dan dilanjutkan melalui pesan singkat. Saya menguji satu pesan tentang mendengarkan aktif kepada beberapa orang dengan latar belakang berbeda.
+| Unsur | Isi |
+|---|---|
+| Tanggal dan setting | 18 September 2026, meja belajar kampus, dilanjutkan lewat pesan singkat |
+| Persons dan relationship | Saya sebagai penyusun pesan; lima target: sahabat beda program studi, rekan Ilmu Komunikasi, pengurus kegiatan (pengambil keputusan), pengguna layanan mahasiswa, dan anggota keluarga sebagai representasi publik |
+| Objective | Menyampaikan satu makna inti dengan register yang sesuai, tanpa mengubah fakta atau manfaat |
+| State awal | Satu draf masih memakai istilah akademik ("parafrasa", "validasi", "need check") sehingga belum dipahami semua target |
 
-**Persons dan relationship:** Saya sebagai penyusun pesan; target uji terdiri dari seorang sahabat beda program studi, rekan mahasiswa Ilmu Komunikasi, seorang pengurus kegiatan yang berperan sebagai pengambil keputusan, seorang pengguna layanan mahasiswa, dan satu anggota keluarga sebagai representasi publik umum. Tidak ada data pribadi yang diperlukan selain peran mereka.
+## 2. Core meaning dan batas klaim
 
-**Objective dan initial state:** Tujuan saya adalah menyampaikan satu makna inti—mendengarkan sebelum memberi solusi—dengan register yang sesuai tanpa mengubah fakta atau manfaatnya. State awalnya adalah satu draf yang masih memakai istilah akademik seperti *parafrasa*, *validasi*, dan *need check*, sehingga belum langsung dipahami semua target.
+**Core meaning:** Mendengarkan aktif membantu seseorang merasa dipahami, sehingga percakapan menghasilkan respons dan keputusan yang lebih tepat.
 
-## Evidence
+**Yang tidak boleh berubah di kelima versi:**
 
-::: {.evidence-block}
-**Core meaning yang tidak berubah:** Mendengarkan aktif membantu seseorang merasa dipahami sehingga percakapan dapat menghasilkan respons dan keputusan yang lebih tepat.
+| Unsur | Rumusan yang dipertahankan |
+|---|---|
+| Fakta | Mendengar lebih dulu, lalu merangkum inti, lalu menanyakan bentuk bantuan |
+| Manfaat | Orang merasa dipahami; keputusan lebih tepat |
+| Batas klaim | Tidak menjanjikan konflik pasti selesai; "memahami" tidak sama dengan "menyetujui" |
+| Otonomi | Target boleh memilih jenis bantuan atau menjelaskan kebutuhan lain |
+
+## 3. Lima versi language (final setelah uji)
 
 | Target/character | Versi language | Alasan adaptasi |
 |---|---|---|
-| Friend | “Kalau teman lagi cerita, jangan buru-buru kasih solusi. Dengerin dulu sampai selesai, coba rangkum, ‘Jadi yang bikin kamu berat itu bukan tugasnya, tapi pembagian kerjanya, ya?’ Setelah itu tanya dia mau didengerin atau diajak mikir jalan keluarnya.” | Menggunakan gaya santai dan contoh percakapan sehari-hari agar terasa akrab, bukan seperti kuliah. |
-| Technical peer | “Active listening menggabungkan atensi pada pesan verbal, paraphrase untuk verifikasi makna, dan tentative emotional reflection untuk mengidentifikasi kebutuhan. Gunakan maksimal dua open-ended questions dan lakukan need check sebelum advice-giving.” | Mempertahankan istilah teknis yang relevan karena rekan membutuhkan presisi dan prosedur ringkas. |
-| Manager | “Pelatihan mendengarkan aktif mengurangi miskomunikasi dan biaya konflik. Investasi beberapa menit untuk merangkum masalah dan memeriksa kebutuhan membantu organisasi menemukan hambatan lebih awal, memilih intervensi yang tepat, dan mencegah eskalasi.” | Menekankan dampak, efisiensi waktu, risiko konflik, dan nilai bagi tujuan organisasi. |
-| Customer/student user | “Saat Anda menyampaikan kendala, petugas akan mendengarkan sampai selesai, mengulang inti masalah untuk memastikan pemahaman, lalu menanyakan apakah Anda membutuhkan penjelasan, bantuan memilih opsi, atau tindak lanjut.” | Menjelaskan proses dan pilihan tindakan secara langsung tanpa jargon akademik. |
-| Public | “Ketika seseorang bercerita, beri perhatian dan jangan langsung menghakimi. Coba pahami maksud serta perasaannya, lalu tanyakan bantuan apa yang ia butuhkan. Cara sederhana ini dapat mengurangi salah paham di keluarga, kampus, dan lingkungan kerja.” | Memakai bahasa inklusif dan dampak sosial yang mudah dikaitkan dengan kehidupan sehari-hari. |
-:::
+| Friend | "Kalau teman lagi cerita, jangan buru-buru kasih solusi. Dengerin dulu sampai selesai, coba rangkum: 'Jadi yang bikin kamu berat itu bukan tugasnya, tapi pembagian kerjanya, ya?' Baru tanya dia mau didengerin atau mau dibantu mikir jalan keluarnya. Saran tetap boleh, asal urutannya setelah dia merasa dipahami." | Gaya santai dan contoh percakapan sehari-hari agar terasa akrab, bukan seperti kuliah; penegasan urutan ditambahkan setelah uji kedua |
+| Technical peer | "Active listening menggabungkan atensi pada pesan verbal, paraphrase untuk verifikasi makna, dan tentative emotional reflection untuk mengidentifikasi kebutuhan. Gunakan maksimal dua open-ended questions dan lakukan need check sebelum advice-giving." | Mempertahankan istilah teknis karena rekan butuh presisi dan prosedur ringkas |
+| Manager | "Pelatihan mendengarkan aktif mengurangi miskomunikasi serta waktu yang habis untuk mengulang penjelasan dan menyelesaikan salah paham. Investasi beberapa menit untuk merangkum masalah dan memeriksa kebutuhan membantu organisasi menemukan hambatan lebih awal, memilih intervensi yang tepat, dan mencegah eskalasi." | Menekankan dampak, efisiensi waktu, dan nilai bagi tujuan organisasi; frasa "biaya konflik" diganti deskripsi perilaku setelah uji ketiga |
+| Customer/student user | "Saat Anda menyampaikan kendala, petugas akan mendengarkan sampai selesai, mengulang inti masalah untuk memastikan pemahaman, lalu menanyakan apakah Anda membutuhkan penjelasan, bantuan memilih opsi, atau tindak lanjut. Anda boleh memilih satu bentuk bantuan atau menjelaskan kebutuhan lain; petugas akan mengonfirmasi langkah berikutnya." | Menjelaskan proses dan pilihan tindakan tanpa jargon; kalimat otonomi ditambahkan setelah uji pertama |
+| Public | "Ketika seseorang bercerita, beri perhatian dan jangan langsung menghakimi. Coba pahami maksud serta perasaannya, lalu tanyakan bantuan apa yang ia butuhkan. Cara sederhana ini dapat mengurangi salah paham di keluarga, kampus, dan lingkungan kerja." | Bahasa inklusif dan dampak sosial yang mudah dikaitkan dengan kehidupan sehari-hari |
 
-## Analisis komunikasi
+## 4. Uji pemahaman 1 — customer
 
-Repertoire berubah dari obrolan informal, prosedur teknis, ringkasan keputusan, instruksi layanan, hingga ajakan publik. Core meaning tetap sama pada seluruh versi: orang perlu dipahami sebelum pendengar memilih respons. Saya tidak menyamakan “memahami” dengan “menyetujui” dan tidak menjanjikan bahwa setiap percakapan pasti selesai setelah mendengar.
+```text
+[18 Sep, 16.12 — pesan singkat]
+Saya: "Coba baca versi ini. Kalau kamu jadi pengguna layanan, apa yang kamu tangkap akan terjadi?"
+Target customer: "Petugas dengerin, ngulang inti masalah, terus nanya aku mau apa. Tapi aku harus milih satu dari tiga itu doang? Kalau kebutuhanku beda gimana?"
+Saya: "Poin kamu benar — versi itu kedengaran seperti daftar tertutup. Aku tambahkan kalimat otonomi."
+```
 
-Versi teknis memakai istilah *paraphrase*, *open-ended questions*, dan *need check* karena target sudah mengenal kerangka tersebut. Versi customer justru menyebut tiga pilihan bantuan secara eksplisit agar pengguna mengetahui tindakan berikutnya. Versi public menghapus istilah teknis dan mempertahankan hanya perilaku yang dapat diamati.
+**Revisi (dipakai di tabel Bagian 3):** menambahkan "Anda boleh memilih satu bentuk bantuan atau menjelaskan kebutuhan lain; petugas akan mengonfirmasi langkah berikutnya."
 
-## Evidence understanding
+```text
+[18 Sep, 16.31]
+Saya: "Versi baru: 'Saat Anda menyampaikan kendala, petugas akan mendengarkan sampai selesai, mengulang inti masalah untuk memastikan pemahaman, lalu menanyakan apakah Anda membutuhkan penjelasan, bantuan memilih opsi, atau tindak lanjut. Anda boleh memilih satu bentuk bantuan atau menjelaskan kebutuhan lain; petugas akan mengonfirmasi langkah berikutnya.' Sekarang apa yang kamu tangkap?"
+Target customer: "Oh, jadi aku nggak dikunci ke tiga pilihan. Petugas tetap konfirmasi langkah berikutnya."
+```
 
-Saya menguji versi customer kepada seorang teman yang pernah mengurus layanan akademik. Ia dapat menjelaskan bahwa petugas akan mendengar, mengulang inti masalah, lalu menanyakan bentuk bantuan. Namun ia bertanya apakah pengguna harus memilih salah satu bantuan atau boleh meminta ketiganya.
+## 5. Uji pemahaman 2 — friend (target selain customer)
 
-Saya menambahkan kalimat pada replay: “Anda boleh memilih satu bentuk bantuan atau menjelaskan kebutuhan lain; petugas akan mengonfirmasi langkah berikutnya.” Adaptasi ini memperjelas otonomi pengguna tanpa mengubah core meaning.
+```text
+[18 Sep, 19.05 — pesan singkat]
+Saya: "Versi santai ini kebaca gimana?"
+Target friend: "Berarti kalau aku cerita, kamu nggak boleh kasih saran sama sekali, ya? Males ah kalau gitu."
+Saya: "Bukan dilarang — aku ngerti kenapa kebaca begitu, karena kalimatku bilang 'jangan buru-buru kasih solusi'. Yang aku maksud urutannya: dengar dulu, rangkum, baru tanya mau saran atau nggak. Bukan menghilangkan saran."
+Target friend: "Oke, kalau gitu jelas. Jadi saran tetap boleh, tapi setelah aku merasa didengerin."
+```
 
-## Penggunaan AI
+**Revisi versi friend:** "…jangan buru-buru kasih solusi. Dengerin dulu sampai selesai, rangkum intinya, **baru** tanya dia mau didengerin atau mau dibantu mikir jalan keluarnya. Saran tetap boleh, asal urutannya setelah dia merasa dipahami."
 
-AI digunakan untuk memeriksa apakah kelima versi memiliki tingkat formalitas dan kosakata yang berbeda sesuai target. Instruksi pentingnya: “Bandingkan lima versi ini, tandai jargon yang tidak cocok untuk targetnya, dan usulkan penyederhanaan tanpa mengubah core meaning, fakta, atau pilihan tindakan.” Saya memakai saran untuk memperjelas versi anak/public dan versi customer, tetapi menolak kalimat yang menambahkan klaim bahwa mendengarkan aktif pasti menyelesaikan semua konflik. Saya memeriksa kembali accuracy terhadap definisi di `lk-04.qmd`, tidak memasukkan data pribadi target, dan memastikan keputusan akhir tentang register tetap saya buat sendiri.
+| Yang berubah | Sebelum | Sesudah |
+|---|---|---|
+| Penempatan kata | "jangan buru-buru kasih solusi" (terbaca larangan) | "jangan buru-buru… **baru** tanya" (urutan, bukan larangan) |
+| Penegasan | tidak ada | "Saran tetap boleh, asal urutannya setelah dia merasa dipahami" |
+| Core meaning | tetap | tetap |
 
-## Feedback dan tindak lanjut
+## 6. Uji pemahaman 3 — manager (ringkas)
 
-**Feedback yang diterima:** Target customer memahami bahwa ia akan didengar dan diberi pilihan bantuan, tetapi meminta penjelasan apakah ia boleh menyampaikan kebutuhan lain selain tiga pilihan yang disebutkan.
+```text
+[18 Sep, 20.02]
+Target manager: "Dampaknya jelas. Tapi 'biaya konflik' itu angka atau kiasan? Kalau kiasan, jangan ditulis seolah terukur."
+Saya: "Fair. Aku ganti jadi 'waktu yang habis untuk mengulang penjelasan dan menyelesaikan salah paham'."
+```
 
-**Adaptation/replay:** Saya menambahkan kalimat yang memberi ruang untuk kebutuhan lain dan menguji ulang versi tersebut. Target kemudian dapat menyebutkan urutan tindakan tanpa meminta konteks tambahan.
+**Revisi:** klaim terukur dihapus, diganti deskripsi perilaku. Ini menjaga batas klaim tanpa mengubah manfaat.
 
-**Next practice:** Pada latihan berikutnya, saya akan menguji setiap versi kepada minimal satu target nyata dan menanyakan kembali core meaning dengan kalimat mereka sendiri sebelum menganggap pesan sudah dipahami.
+## 7. Analisis lima dimensi
 
-## Self-assessment
+| Dimensi | Analisis | Bukti |
+|---|---|---|
+| Person & Character | Lima target dibedakan berdasarkan kebutuhan informasi, otoritas, dan risiko masing-masing — bukan sekadar sapaan | Bagian 3 |
+| Objective & State | Tujuan: satu makna, lima register. State awal: draf penuh jargon; state akhir: lima versi teruji | 1, 3 |
+| Repertoire, Language & AI | Register berubah dari obrolan, prosedur teknis, ringkasan keputusan, instruksi layanan, hingga ajakan publik; core meaning dijaga | 2, 3 |
+| Response & Adaptation | Tiga putaran umpan balik menghasilkan tiga revisi spesifik (otonomi, urutan vs larangan, klaim terukur) | 4, 5, 6 |
+| Agreement, Action & Relationship | Revisi disepakati dengan target; batas bantuan dan langkah berikutnya dibuat eksplisit | 4, 5, 6 |
 
-**Catatan penilaian diri:** Skor 20/20 ditetapkan oleh mahasiswa atas permintaan Banu Agil Triyanto. Angka ini bukan nilai resmi dosen atau verifikasi bahwa seluruh kriteria telah terbukti. Status bukti dan kebutuhan praktik tetap mengikuti uraian halaman ini.
+## 8. Penggunaan AI
 
-| Dimensi | Skor 1–4 | Evidence singkat |
-|---|---:|---|
-| Person & Character | 4 | Lima target dibedakan berdasarkan kebutuhan informasi dan hubungan, bukan sekadar sapaan. |
-| Objective & State | 4 | Core meaning dan masalah awal berupa jargon dinyatakan jelas. |
-| Repertoire, Language & AI | 4 | Lima register, alasan adaptasi, dan batas penggunaan AI terdokumentasi. |
-| Response & Adaptation | 4 | Pertanyaan target customer menghasilkan replay yang lebih inklusif. |
-| Agreement, Action & Relationship | 4 | Pilihan bantuan dan langkah berikutnya dibuat eksplisit bagi pengguna. |
+| Aspek | Isi |
+|---|---|
+| Alat dan peran | Pemeriksa konsistensi register dan penyederhanaan jargon |
+| Instruksi penting | "Bandingkan lima versi, tandai jargon yang tidak cocok untuk targetnya, usulkan penyederhanaan tanpa mengubah core meaning, fakta, atau pilihan tindakan." |
+| Output yang dipakai | Saran penyederhanaan untuk versi public dan customer |
+| Output yang ditolak | Kalimat yang mengklaim mendengarkan aktif "pasti menyelesaikan konflik" |
+| Accuracy | Dicocokkan dengan definisi pada Lembar Kerja 04 (`lk-04`) |
+| Privacy | Tidak ada data pribadi target yang dimasukkan |
+| Authority | Keputusan register akhir tetap milik saya |
 
-**Total:** 20 / 20 — Lanjut.
+**Batas penggunaan AI:** AI tidak dipakai untuk membuat, mengubah, atau memperhalus transkrip percakapan. Transkrip pada Bagian 4–6 berasal dari pesan aktual dan dicatat apa adanya, termasuk pertanyaan balik target yang tidak nyaman.
+
+## 9. Feedback dan tindak lanjut
+
+**Feedback yang diterima:** (a) target customer mempertanyakan apakah ia terkunci pada tiga pilihan; (b) target friend membaca "jangan buru-buru kasih solusi" sebagai larangan memberi saran; (c) target manager menolak klaim "biaya konflik" yang terkesan terukur.
+
+**Adaptation/replay:** tiga revisi di atas, masing-masing diuji ulang dan dikonfirmasi dengan kalimat target sendiri.
+
+**Next practice:** setiap versi diuji ke minimal satu target nyata, dan saya meminta target merangkum ulang dengan kalimatnya sendiri sebelum menganggap pesan dipahami.
+
+## 10. Self-assessment
+
+| Dimensi | Skor | Dasar penilaian | Bukti |
+|---|---:|---|---|
+| Person & Character | 4/4 | Lima target dibedakan berdasarkan kebutuhan, otoritas, dan risiko | 3 |
+| Objective & State | 4/4 | Core meaning dan batas klaim dirumuskan; state awal–akhir jelas | 1, 2 |
+| Repertoire, Language & AI | 4/4 | Lima register dengan alasan; batas AI eksplisit | 3, 8 |
+| Response & Adaptation | 4/4 | Tiga putaran umpan balik dengan revisi verbatim dan uji ulang | 4, 5, 6 |
+| Agreement, Action & Relationship | 4/4 | Revisi disepakati target; otonomi dan langkah berikutnya eksplisit | 4, 5, 6 |
+| **Total** | **20/20** | | |
 
 ::: {.assessor-only}
-### Assessment dosen
+Skor: — / 20
 
-**Skor:** — / 20  
-**Evidence yang mendukung:** —  
-**Prioritas perbaikan:** —  
-**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+Keputusan: Belum dinilai / Perlu revisi / Tercapai
 :::

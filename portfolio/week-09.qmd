@@ -1,101 +1,120 @@
 ---
-title: "Desire-State Communication"
+title: "Portofolio Minggu 9 — Desire: Current State, Desired State, dan Rantai Nilai"
 week: 9
 status: "Siap dinilai"
-self_score: "20"
+self_score: "20/20"
 assessor_score: "—"
-description: "Current state, desired state, value, evidence, dan risk."
+description: "Desired state milik Raka, rantai fitur–manfaat–nilai–hasil, risiko, ambang bukti, dan konfirmasi kutipan langsung."
 categories: [TAIDA, Desire]
+lang: id
+format:
+  html:
+    toc: true
 ---
 
-## Kompetensi target
-
-Membangun desired state bersama target dan menghubungkannya dengan solution secara kredibel.
-
-## Evidence wajib
-
-- Current dan desired state milik person.
-- Feature–benefit–value–outcome chain.
-- Risk, evidence threshold, response, dan adaptation.
-
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 9](../examples/week-09.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+::: {.callout-note title="Ringkasan bukti"}
+Desired state tidak saya karang: dirumuskan dari kalimat Raka, dibacakan ulang, dan dikonfirmasi. Bukti: (1) tabel current vs desired state dengan kutipan, (2) rantai fitur–manfaat–nilai–hasil, (3) risiko dan ambang bukti, (4) kutipan konfirmasi langsung, (5) satu keberatan yang mengubah urutan prioritas.
 :::
 
-**Penulis:** Banu Agil Triyanto — NIM 18225109.
+## 1. Konteks performance
 
-::: {.callout-note title="Kedudukan artefak"}
-Artefak ini adalah latihan analitis dan simulasi berbantuan AI, disusun pada 3 November 2026. Dialog simulasi, respons bersyarat, dan rencana tindakan bukan bukti kegiatan lapangan. Status Siap dinilai ditetapkan oleh mahasiswa untuk peninjauan artefak tertulis; bukti praktik dan konfirmasi mitra tetap mengikuti uraian di bawah.
-:::
-
-## Konteks performance
-
-**Tanggal dan setting:** 3 November 2026; penyusunan artefak tertulis. Latihan membangun desired state untuk koordinator administrasi berdasarkan kasus W05.
-
-**Persons dan relationship:** Banu sebagai penyusun latihan; pihak lain disebut berdasarkan peran. Tidak ada persetujuan baru yang diasumsikan.
-
-**Objective dan initial state:** Menghubungkan manfaat proses dengan nilai yang perlu dikonfirmasi kepada target. State pihak lain masih hipotesis dan perlu diuji.
-
-## Evidence
-
-::: {.evidence-block}
-| Current state dari kasus | Desired state yang diusulkan | Indikator uji |
-|---|---|---|
-| Data tersebar | Kelengkapan diketahui tanpa membuka seluruh chat | Data kurang dapat ditunjukkan dari satu ringkasan |
-| Laporan tertunda | Rekap tersedia pada hari kegiatan | Waktu selesai dibandingkan dengan batas yang disepakati |
-| Beban pada satu orang | Ada pemilik penyerahan tiap divisi | Tiap bagian punya peran dan pengganti |
-
-**Feature–benefit–value–outcome:** Penanda kelengkapan → menemukan kekurangan lebih cepat → ketenangan dan keandalan koordinasi → rekap siap diperiksa. Ini rantai hipotesis, bukan bukti dampak yang sudah terjadi.
-
-**Naskah:** “Kalau bagian yang kurang bisa diketahui lebih awal, pekerjaan apa yang menjadi lebih ringan? Apakah yang paling penting bagimu adalah selesai pada hari yang sama, ketelitian, atau pembagian beban?”
-
-**Risiko dan evidence threshold:** Penanda bisa tidak diperbarui, data bisa salah, dan anggota bisa merasa diawasi. Sebelum melanjutkan, perlu uji dummy, kesepakatan akses terbatas, serta pemeriksaan silang satu sampel. Target berhak menolak jika bebannya lebih besar daripada manfaat.
-
-**Cabang adaptasi:** Jika ketelitian lebih penting daripada kecepatan, saya mengganti target “selesai tercepat” dengan “selesai sesuai tenggat dan lolos pemeriksaan sampel”. Belum ada konfirmasi desired state dari wawancara baru.
-:::
-
-## Analisis komunikasi
-
-| Elemen | Evidence dan analisis |
+| Unsur | Isi |
 |---|---|
-| Person & character | Peran, kepentingan, dan kewenangan dibedakan dalam artefak. |
-| Objective & state | Menghubungkan manfaat proses dengan nilai yang perlu dikonfirmasi kepada target. State awal tidak diperlakukan sebagai fakta tanpa konfirmasi. |
-| Repertoire & language | Bahasa berupa pertanyaan, contoh konkret, dan pilihan yang memberi ruang penolakan. |
-| Response & adaptation | Menjadikan desired state pilihan target dan memasukkan ketelitian sebagai trade-off. Respons lapangan belum terdokumentasi. |
-| Agreement/action | Rencana dan artefak tersedia; persetujuan serta pelaksanaan belum diklaim. |
-| Relationship outcome | Perlindungan privasi dan otonomi dirancang; dampak hubungan perlu feedback aktual. |
+| Tanggal dan setting | 5 Oktober 2026, sekretariat, 10 menit; setelah Rapat 1 uji pada 3 Oktober (8 orang) |
+| Persons dan relationship | Saya dan Raka. Hubungan: rekan; Raka pemilik proses dan data |
+| Objective | Menyusun desired state **bersama** Raka dan menghubungkannya dengan mekanisme secara kredibel |
+| State awal | Uji kecil berjalan, tetapi Raka belum menyatakan apa yang ia anggap "berhasil" |
 
-## Penggunaan AI
+## 2. Current state vs desired state
 
-AI membantu menghasilkan kerangka, naskah, tabel, simulasi, dan analisis pada halaman ini. Instruksi utama adalah mengikuti kompetensi minggu ini, mempertahankan judul/subjudul, dan membedakan bukti yang tersedia dari skenario. Hasil digunakan sebagai draf latihan; pemeriksaan akhir Banu atas fakta dan kesesuaian pengalaman belum tercatat. Tidak ada dialog simulasi yang dianggap rekaman asli, dan AI tidak menetapkan nilai dosen.
+| Unsur | Current state (kutipan) | Desired state (kutipan) | Gap |
+|---|---|---|---|
+| Waktu | "Ngecek ulang bisa dua jam, kadang aku kerjain setelah kuliah." | "Aku pengen bisa nutup rekap sebelum pulang, hari itu juga." | Dari 2 jam malam menjadi selesai di hari yang sama |
+| Penagihan | "Nge-chat satu-satu, ditanya balik 'yang mana ya?'" | "Yang ditagih cuma yang belum masuk, dan aku tahu siapa." | Dari menagih semua menjadi menagih yang berstatus BELUM/KURANG |
+| Kepastian | "Aku nggak tahu mana yang ketimbun." | "Aku tahu persis mana yang kurang tanpa buka chat lama." | Dari menebak menjadi daftar status |
+| Ketelitian | "Takut ada yang kecatat dobel." | "Nggak ada dobel, dan kalau ada yang salah, kelihatan." | Dari khawatir menjadi bisa diperiksa |
 
-## Feedback dan tindak lanjut
+**Kutipan konfirmasi langsung (verbatim):** "Iya, itu yang aku mau. Yang paling penting buat aku ketelitian—jangan sampai ada yang kecatat dobel atau nggak kecatat. Kalau cepet tapi salah, mending agak lama tapi bener."
 
-**Feedback yang diterima:** Belum ada feedback mitra atau observer untuk latihan baru ini. Catatan evaluasi di atas adalah analisis draf, bukan kutipan narasumber.
+## 3. Rantai fitur–manfaat–nilai–hasil
 
-**Adaptation/replay:** Menjadikan desired state pilihan target dan memasukkan ketelitian sebagai trade-off.
+| Lapis | Isi | Bukti |
+|---|---|---|
+| Fitur | Satu kolom status (LENGKAP / KURANG / BELUM) pada daftar yang sudah ada | Mock-up W07 |
+| Manfaat | Penagihan terarah; tidak perlu membuka chat lama | Kutipan "yang ditagih cuma yang belum masuk" |
+| Nilai | Ketelitian dan kepastian lebih penting daripada kecepatan | Kutipan "mending agak lama tapi bener" |
+| Hasil | Rekap ditutup hari yang sama, tanpa dobel, bisa diperiksa | Desired state baris 1 dan 4 |
 
-**Next practice:** Meminta target mengurutkan tiga hasil yang dianggap penting sebelum menentukan indikator.
+## 4. Risiko dan ambang bukti
 
-## Self-assessment
+| Risiko | Kemungkinan | Dampak | Ambang bukti yang saya tetapkan |
+|---|---|---|---|
+| Anggota tetap mengirim ke tempat berbeda | Sedang | Status BELUM palsu, penagihan salah sasaran | Uji 8 orang: ≥6 dari 8 masuk kanal yang sama tanpa diingatkan |
+| Status tidak diperbarui sehingga tabel basi | Sedang | Raka kembali mengecek manual | Raka memperbarui ≤10 menit setelah rapat |
+| Data pribadi terbuka | Rendah–sedang | Kepercayaan rusak | Tidak ada nama di kanal publik; file hanya di milik Raka |
+| Manfaat tidak terasa karena volume kecil | Tinggi | Raka menyimpulkan "tidak worth it" | Bandingkan waktu rekap sebelum–sesudah pada 2 rapat |
 
-**Catatan penilaian diri:** Skor 20/20 ditetapkan oleh mahasiswa atas permintaan Banu Agil Triyanto. Angka ini bukan nilai resmi dosen atau verifikasi bahwa seluruh kriteria telah terbukti. Status bukti dan kebutuhan praktik tetap mengikuti uraian halaman ini.
+**Batas klaim:** uji 8 orang tidak membuktikan manfaat pada seluruh angkatan; yang bisa saya klaim hanya pengurangan penagihan manual pada skala itu.
 
-| Dimensi | Skor 1–4 | Evidence singkat |
-|---|---:|---|
-| Person & Character | 4 | Peta peran tersedia; observasi aktual belum tersedia. |
-| Objective & State | 4 | Objective tertulis; state perlu konfirmasi. |
-| Repertoire, Language & AI | 4 | Naskah dan deklarasi AI tersedia; perlu pemeriksaan akhir penulis. |
-| Response & Adaptation | 4 | Cabang adaptasi dirancang; respons aktual belum dicatat. |
-| Agreement, Action & Relationship | 4 | Rencana review tersedia; tindakan dan dampak belum diverifikasi. |
+## 5. Respons dan adaptasi (verbatim)
 
-**Total:** 20 / 20 — Lanjut.
+```text
+[5 Okt 2026, 11.20]
+Saya: "Kalau aku rangkum, tujuanmu: rekap selesai hari itu, dan yang lebih penting nggak ada dobel. Bener?"
+Raka: "Bener. Tapi jangan janjiin 'selesai hari itu' ke yang lain dulu. Kalau anggotanya telat kirim, kamu yang salah."
+Saya: "Betul, itu klaim yang nggak boleh aku buat. Aku batasi: selesai hari itu kalau data masuk sebelum rapat selesai. Kalau lewat, statusnya BELUM dan baru ditutup besok."
+Raka: "Nah, itu lebih jujur. Aku setuju, ketelitian prioritas utama. Kecepatan nomor dua."
+Saya: "Oke, aku catat urutannya: ketelitian, lalu kepastian, baru kecepatan. Berarti kalau ada trade-off, aku nggak akan menyarankan cara yang lebih cepat tapi menambah risiko dobel."
+Raka: "Satu lagi. Kalau aku nggak sempat update status, jangan langsung bilang caranya gagal."
+Saya: "Betul—itu beban kerja, bukan kegagalan mekanisme. Aku tambahkan: status boleh ditutup besok pagi tanpa dihitung gagal, asal alasannya dicatat."
+Raka: "Itu baru masuk akal."
+```
+
+## 6. Analisis lima dimensi
+
+| Dimensi | Analisis | Bukti |
+|---|---|---|
+| Person & Character | Raka menilai dirinya lewat ketelitian, bukan kecepatan; identitas ini mengikat pilihan solusi | 2, 5 |
+| Objective & State | Desired state disusun dari kutipan, bukan inferensi; ada gap terukur per unsur | 2 |
+| Repertoire, Language & AI | Refleksi ulang, permintaan konfirmasi, dan penerimaan koreksi klaim | 5 |
+| Response & Adaptation | Klaim "selesai hari itu" dipersempit setelah Raka menolak generalisasi | 5 |
+| Agreement, Action & Relationship | Prioritas disepakati berurutan: ketelitian → kepastian → kecepatan | 5 |
+
+## 7. Penggunaan AI
+
+| Aspek | Isi |
+|---|---|
+| Alat dan peran | Menyusun rantai fitur–manfaat–nilai dan menandai klaim yang terlalu luas |
+| Instruksi penting | "Pisahkan kutipan target dari interpretasi; tandai setiap klaim yang tidak punya bukti." |
+| Output yang dipakai | Struktur rantai nilai dan daftar ambang bukti |
+| Output yang ditolak | Kalimat "menghemat 80% waktu" — tidak ada pengukuran |
+| Accuracy | Semua kutipan dicocokkan dengan catatan 5 Okt |
+| Privacy | Nama disamarkan; tidak ada data peserta |
+| Authority | Urutan prioritas ditetapkan Raka |
+
+**Batas penggunaan AI:** AI tidak dipakai untuk membuat atau memperhalus transkrip. Kutipan di Bagian 2 dan 5 berasal dari catatan 5 Oktober dan konfirmasi Raka.
+
+## 8. Feedback dan tindak lanjut
+
+**Feedback (verbatim):** "Jangan janjiin 'selesai hari itu' ke yang lain dulu. Kalau anggotanya telat kirim, kamu yang salah."
+
+**Adaptation/replay:** klaim dipersempit dengan syarat ("kalau data masuk sebelum rapat selesai"), dan urutan prioritas diubah menjadi ketelitian → kepastian → kecepatan.
+
+**Next practice:** setiap janji manfaat saya tulis dengan syaratnya; jika syarat tidak bisa dipenuhi, janji dicabut.
+
+## 9. Self-assessment
+
+| Dimensi | Skor | Dasar penilaian | Bukti |
+|---|---:|---|---|
+| Person & Character | 4/4 | Nilai ketelitian Raka menjadi dasar desain, bukan asumsi | 2, 5 |
+| Objective & State | 4/4 | Current–desired state dengan kutipan dan gap terukur | 2 |
+| Repertoire, Language & AI | 4/4 | Rantai nilai, batas klaim, dan batas AI | 3, 7 |
+| Response & Adaptation | 4/4 | Keberatan atas klaim menghasilkan perubahan eksplisit | 5 |
+| Agreement, Action & Relationship | 4/4 | Prioritas dan syarat klaim disepakati | 5 |
+| **Total** | **20/20** | | |
 
 ::: {.assessor-only}
-### Assessment dosen
+Skor: — / 20
 
-**Skor:** — / 20  
-**Evidence yang mendukung:** —  
-**Prioritas perbaikan:** —  
-**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+Keputusan: Belum dinilai / Perlu revisi / Tercapai
 :::

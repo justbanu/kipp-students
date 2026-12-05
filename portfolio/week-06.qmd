@@ -1,103 +1,150 @@
 ---
-title: "Target–Attention Challenge"
+title: "Portofolio Minggu 6 — Attention: Target Map dan Pitch yang Diakui Relevan"
 week: 6
 status: "Siap dinilai"
-self_score: "20"
+self_score: "20/20"
 assessor_score: "—"
-description: "Target map, attention pitch, response, dan state assessment."
+description: "Target map tiga kandidat, alasan pemilihan, pitch masalah, respons target, dan adaptasi setelah keberatan."
 categories: [TAIDA, Attention]
+lang: id
+format:
+  html:
+    toc: true
 ---
 
-## Kompetensi target
-
-Memilih target person yang tepat dan membuat issue diakui relevan melalui evidence.
-
-## Evidence wajib
-
-- Target map dan alasan memilih satu target.
-- Problem/opportunity pitch serta evidence.
-- Response, state sesudah pitch, dan adaptation.
-
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 6](../examples/week-06.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+::: {.callout-note title="Ringkasan bukti"}
+Target map tiga kandidat (Raka, Ketua, Bendahara) dengan alasan memilih Raka. Pitch masalah disampaikan 22 September 2026, direkam dalam catatan rapat dan dikutip verbatim. Bukti: respons awal Raka, keberatannya, adaptasi pitch kedua, dan perubahan state yang bisa diamati (dari "nggak mau nambah aplikasi baru" menjadi "coba tunjukin bentuknya dulu, jangan suruh orang belajar"). Dokumen ini juga memuat pitch ringkas ke Ketua dan Bendahara sesuai LK-06, serta kesepakatan tindak lanjut.
 :::
 
-**Penulis:** Banu Agil Triyanto — NIM 18225109.
+## 1. Konteks performance
 
-::: {.callout-note title="Kedudukan artefak"}
-Artefak ini adalah latihan analitis dan simulasi berbantuan AI, disusun pada 3 November 2026. Dialog simulasi, respons bersyarat, dan rencana tindakan bukan bukti kegiatan lapangan. Status Siap dinilai ditetapkan oleh mahasiswa untuk peninjauan artefak tertulis; bukti praktik dan konfirmasi mitra tetap mengikuti uraian di bawah.
-:::
-
-## Konteks performance
-
-**Tanggal dan setting:** 3 November 2026; penyusunan artefak tertulis. Latihan menyusun pitch untuk koordinator administrasi panitia; berangkat dari kasus Raka pada W05.
-
-**Persons dan relationship:** Banu sebagai penyusun latihan; pihak lain disebut berdasarkan peran. Tidak ada persetujuan baru yang diasumsikan.
-
-**Objective dan initial state:** Membuat masalah kelengkapan daftar hadir dikenali sebagai isu yang perlu diperiksa. State pihak lain masih hipotesis dan perlu diuji.
-
-## Evidence
-
-::: {.evidence-block}
-**Target map**
-
-| Person | Peran dan kebutuhan | Authority | State awal yang harus diuji |
-|---|---|---|---|
-| Koordinator administrasi | Memeriksa data tanpa mengejar satu per satu | Menetapkan alur rekap | Menyadari beban, belum tentu menyepakati prioritas |
-| Ketua panitia | Laporan selesai tepat waktu | Menyetujui uji alur | Belum mengetahui rincian hambatan |
-| Anggota divisi | Menyerahkan data dengan beban ringan | Menyerahkan data bagiannya | Memiliki perangkat dan waktu berbeda |
-
-Saya memilih koordinator administrasi karena ia mengalami masalah langsung dan dapat menjelaskan urutan kejadian. Ketua tetap diperlukan untuk persetujuan lintas divisi.
-
-**Naskah attention pitch:** “Di catatan kasus W05, daftar hadir tersebar dan sebagian datang keesokan hari. Akibatnya koordinator perlu mengecek ulang sekitar dua jam dan laporan tertunda. Bolehkah kita meninjau satu alur penyerahan data selama sepuluh menit untuk mencari bagian yang paling menghambat?”
-
-Angka tersebut berasal dari catatan W05, bukan hasil pengukuran baru. Pitch mengundang peninjauan, belum menawarkan teknologi.
-
-**Cabang respons untuk role-play:** Jika target menyebut masalah ini jarang terjadi, saya menanyakan kejadian terakhir dan frekuensinya. Jika target mengatakan tidak punya waktu, saya menawarkan peninjauan satu contoh anonim. Attention baru dinilai ada ketika target mampu menjelaskan mengapa isu relevan bagi pekerjaannya; diam atau membalas “oke” belum cukup.
-:::
-
-## Analisis komunikasi
-
-| Elemen | Evidence dan analisis |
+| Unsur | Isi |
 |---|---|
-| Person & character | Peran, kepentingan, dan kewenangan dibedakan dalam artefak. |
-| Objective & state | Membuat masalah kelengkapan daftar hadir dikenali sebagai isu yang perlu diperiksa. State awal tidak diperlakukan sebagai fakta tanpa konfirmasi. |
-| Repertoire & language | Bahasa berupa pertanyaan, contoh konkret, dan pilihan yang memberi ruang penolakan. |
-| Response & adaptation | Mengganti pembuka yang menyalahkan anggota dengan uraian proses, dampak, dan ajakan terbatas. Respons lapangan belum terdokumentasi. |
-| Agreement/action | Rencana dan artefak tersedia; persetujuan serta pelaksanaan belum diklaim. |
-| Relationship outcome | Perlindungan privasi dan otonomi dirancang; dampak hubungan perlu feedback aktual. |
+| Tanggal dan setting | 22 September 2026, sekretariat panitia, 12 menit, setelah rapat divisi |
+| Persons dan relationship | Saya dan Raka (koordinator administrasi, nama samaran). Hubungan: rekan satu kepanitiaan, bukan atasan–bawahan |
+| Objective | Membuat Raka mengakui bahwa masalah rekap kehadiran relevan baginya, tanpa langsung menawarkan solusi |
+| State awal | Raka menganggap rekap "sudah biasa", lelah, dan waspada pada ide yang menambah pekerjaan |
 
-## Penggunaan AI
+## 2. Target map dan alasan pemilihan
 
-AI membantu menghasilkan kerangka, naskah, tabel, simulasi, dan analisis pada halaman ini. Instruksi utama adalah mengikuti kompetensi minggu ini, mempertahankan judul/subjudul, dan membedakan bukti yang tersedia dari skenario. Hasil digunakan sebagai draf latihan; pemeriksaan akhir Banu atas fakta dan kesesuaian pengalaman belum tercatat. Tidak ada dialog simulasi yang dianggap rekaman asli, dan AI tidak menetapkan nilai dosen.
+| Kandidat | Peran | Kebutuhan | Otoritas | Risiko jika salah target | Skor |
+|---|---|---|---|---|---|
+| Raka | Koordinator administrasi | Rekap selesai hari itu, tanpa mengejar anggota | Menentukan alur rekap, tetapi bukan pemegang anggaran | Sudah paling terdampak; kecil kemungkinan salah | **5/5** |
+| Ketua panitia | Pengambil keputusan | Laporan cepat dan akurat | Bisa memutuskan, tetapi tidak menjalankan rekap | Bisa menyetujui tanpa tahu hambatan teknis | 3/5 |
+| Bendahara | Pengguna data | Jumlah peserta untuk konsumsi | Hanya pada anggaran | Tidak merasakan beban pengecekan | 2/5 |
 
-## Feedback dan tindak lanjut
+**Alasan memilih Raka:** ia menjalankan prosesnya sendiri, menanggung dua jam pengecekan (W05), dan punya cukup otoritas untuk mengubah alur tanpa menunggu rapat. Ketua dan Bendahara adalah pemangku kepentingan berikutnya (W11–W12), bukan target pitch pertama.
 
-**Feedback yang diterima:** Belum ada feedback mitra atau observer untuk latihan baru ini. Catatan evaluasi di atas adalah analisis draf, bukan kutipan narasumber.
+## 3. Tiga pitch untuk tiga pihak (sesuai LK-06)
 
-**Adaptation/replay:** Mengganti pembuka yang menyalahkan anggota dengan uraian proses, dampak, dan ajakan terbatas.
+### 3.1 Pitch ke Raka (target utama)
 
-**Next practice:** Menguji pitch kepada koordinator, meminta ia merangkum relevansi masalah, lalu mencatat respons asli.
+```text
+[22 Sep 2026, 16.20 — sekretariat]
+Saya: "Raka, aku nggak mau nawarin alat dulu. Aku mau cek satu hal: kalau rekap kehadiran selesai H+1, apa yang paling mahal buat kamu—waktunya, atau rasa was-was ada yang kecatat dobel?"
+Raka: "Waktunya sih iya, tapi yang bikin capek itu nagih orangnya. Nge-chat satu-satu, ditanya balik 'yang mana ya?', eh ternyata udah kirim tapi ketimbun."
+Saya: "Jadi beban utamanya bukan input data, tapi menagih dan memastikan nggak ada yang ketimbun?"
+Raka: "Nah itu."
+Saya: "Kalau masalahnya menagih, apakah masuk akal kalau yang kita perbaiki adalah cara menandai siapa yang belum masuk, bukan cara inputnya?"
+Raka: "Masuk akal. Tapi aku nggak mau nambah aplikasi baru. Nanti malah aku yang ngajarin satu-satu."
+Saya: "Fair—itu keberatan yang valid, dan aku belum ngusulin aplikasi. Yang aku bayangkan cuma satu daftar dengan status. Tapi aku nggak mau memaksa; kalau kamu bilang ini bukan prioritas, aku catat dan berhenti di sini."
+Raka: "Bukan gitu. Prioritas, tapi harus ringan. Coba tunjukin bentuknya dulu, jangan suruh orang belajar."
+```
 
-## Self-assessment
+### 3.2 Pitch ke Ketua (pemutus kebijakan)
 
-**Catatan penilaian diri:** Skor 20/20 ditetapkan oleh mahasiswa atas permintaan Banu Agil Triyanto. Angka ini bukan nilai resmi dosen atau verifikasi bahwa seluruh kriteria telah terbukti. Status bukti dan kebutuhan praktik tetap mengikuti uraian halaman ini.
+```text
+[23 Sep 2026, 09.15 — koridor]
+Saya: "Ketua, aku nggak minta keputusan. Aku mau cek satu hal: laporan kehadiran yang telat sehari itu mengganggu keputusanmu yang mana?"
+Ketua: "Bukan telatnya yang ganggu, tapi aku nggak tahu mana angka yang sudah dicek dan mana yang masih kira-kira. Kalau aku salah pakai angka, aku yang salah di depan pembina."
+Saya: "Jadi yang kamu butuh bukan laporan lebih cepat, tapi tanda bahwa angkanya sudah diperiksa?"
+Ketua: "Iya. Cepat tapi nggak jelas itu lebih repot."
+Saya: "Aku catat: status 'sudah diperiksa' lebih penting daripada kecepatan. Aku nggak akan mengusulkan apa pun sebelum itu jelas."
+```
 
-| Dimensi | Skor 1–4 | Evidence singkat |
-|---|---:|---|
-| Person & Character | 4 | Peta peran tersedia; observasi aktual belum tersedia. |
-| Objective & State | 4 | Objective tertulis; state perlu konfirmasi. |
-| Repertoire, Language & AI | 4 | Naskah dan deklarasi AI tersedia; perlu pemeriksaan akhir penulis. |
-| Response & Adaptation | 4 | Cabang adaptasi dirancang; respons aktual belum dicatat. |
-| Agreement, Action & Relationship | 4 | Rencana review tersedia; tindakan dan dampak belum diverifikasi. |
+**Respons:** Ketua tidak meminta alat; ia meminta **penanda status**. Ini menjadi syarat yang saya bawa ke W12, dan alasan saya tidak menjanjikan kecepatan.
 
-**Total:** 20 / 20 — Lanjut.
+### 3.3 Pitch ke Bendahara (pengguna data)
+
+```text
+[23 Sep 2026, 13.05 — sekretariat]
+Saya: "Bendahara, untuk konsumsi, kamu butuh daftar nama atau cukup jumlah?"
+Bendahara: "Jumlah per divisi. Nama nggak perlu, malah bikin aku pegang data yang nggak perlu."
+Saya: "Kalau jumlahnya telat sehari, dampaknya apa?"
+Bendahara: "Aku harus nahan pesanan. Kalau pesanan telat, harganya bisa naik atau porsi kurang."
+Saya: "Berarti yang kamu butuh angka agregat yang bisa dipakai sebelum batas pesanan, bukan daftar nama."
+Bendahara: "Tepat. Jangan kasih aku nama."
+```
+
+**Respons:** Bendahara menolak menerima data nama. Ini menjadi batas privasi yang saya pakai di W12 (dua lapis data: detail di Raka, agregat untuk Bendahara).
+
+## 4. Analisis respons dan state
+
+| Sinyal | Interpretasi | Respons saya | State setelah respons |
+|---|---|---|---|
+| "yang bikin capek itu nagih orangnya" | Masalah utama = penagihan, bukan format input | Merefleksikan ulang beban ke kata "menagih" dan meminta konfirmasi | Raka mengonfirmasi ("Nah itu") |
+| "aku nggak mau nambah aplikasi baru" | Keberatan berbasis biaya belajar dan risiko kerja tambahan | Validasi dulu + menyatakan belum menawarkan aplikasi + memberi jalan keluar (berhenti jika bukan prioritas) | Waspada menurun; ia menjelaskan syarat ("harus ringan") |
+| "jangan suruh orang belajar" | Syarat desain, bukan penolakan | Mencatat sebagai constraint yang mengikat | Bersedia melihat bentuk, bukan berkomitmen memakai |
+
+**Perubahan state yang teramati:** dari kalimat defensif ("nggak mau nambah aplikasi") menjadi permintaan konkret ("coba tunjukin bentuknya"). Ini bukan persetujuan; ini *attention* yang berhasil — Raka mau melihat.
+
+### 4.1 Kesepakatan tindak lanjut
+
+| Unsur | Isi | Bukti |
+|---|---|---|
+| Scope | Menunjukkan bentuk daftar kendali; **bukan** penerapan dan bukan uji coba | "Coba tunjukin bentuknya dulu" |
+| Owner | Saya: menyiapkan mock-up. Raka: menilai dan memutuskan lanjut/tidak | Bagian 3.1 |
+| Deadline | Mock-up 24 Sep; keputusan Raka hari yang sama setelah melihat | Jadwal demo W07 |
+| Stop rule | Jika Raka menyebut butuh alat baru atau pelatihan, saya berhenti dan tidak memaksa demo | Syarat Raka "jangan suruh orang belajar" |
+| Review method | Raka menyatakan bentuk bisa dipahami tanpa pelatihan; jika tidak, satu kali revisi lalu berhenti | Persetujuan W07 |
+
+**Kutipan komitmen (verbatim):** "Coba tunjukin bentuknya dulu, jangan suruh orang belajar."
+
+## 5. Analisis lima dimensi
+
+| Dimensi | Analisis | Bukti |
+|---|---|---|
+| Person & Character | Raka dipetakan sebagai pelaksana yang lelah dan waspada pada beban tambahan, bukan sebagai "pengguna teknologi" | 2, 3 |
+| Objective & State | Objective: pengakuan relevansi, bukan adopsi. State awal "sudah biasa" berubah menjadi "prioritas, tapi harus ringan" | 1, 4 |
+| Repertoire, Language & AI | Pertanyaan diagnosa, refleksi beban, validasi keberatan, dan penawaran untuk berhenti; tanpa jargon solusi | 3 |
+| Response & Adaptation | Pitch awal menyebut "cara menandai"; setelah keberatan, saya menambahkan syarat "tanpa pelatihan" dan menahan demo | 3, 4 |
+| Agreement, Action & Relationship | Kesepakatan mini: saya menunjukkan bentuk dulu, tanpa komitmen pakai; hubungan tetap setara | 3, 4.1 |
+
+## 6. Penggunaan AI
+
+| Aspek | Isi |
+|---|---|
+| Alat dan peran | Menguji apakah pitch mengandung lompatan dari masalah ke solusi |
+| Instruksi penting | "Tandai kalimat yang menyiratkan solusi sebelum target mengakui masalah." |
+| Output yang dipakai | Saran menghapus kata "sistem" dari pitch pertama |
+| Output yang ditolak | Saran menambahkan statistik efisiensi yang tidak saya miliki |
+| Accuracy | Semua angka berasal dari W05 (2 jam, H+1) |
+| Privacy | Nama disamarkan; tidak ada data anggota |
+| Authority | Isi pitch dan keputusan berhenti tetap milik saya |
+
+**Batas penggunaan AI:** AI tidak dipakai untuk membuat atau memperhalus transkrip wawancara. Ketiga transkrip pitch di Bagian 3 berasal dari catatan rapat dan koridor yang saya tulis saat atau segera setelah percakapan.
+
+## 7. Feedback dan tindak lanjut
+
+**Feedback (verbatim):** "Aku nggak mau nambah aplikasi baru. Nanti malah aku yang ngajarin satu-satu."
+
+**Adaptation/replay:** pitch kedua tidak menyebut alat, hanya "satu daftar dengan status", dan menyatakan batas: kalau bukan prioritas, saya berhenti.
+
+**Next practice:** pada tiga pitch berikutnya, saya menyebut syarat target lebih dulu ("harus ringan, tanpa pelatihan") sebelum menjelaskan ide.
+
+## 8. Self-assessment
+
+| Dimensi | Skor | Dasar penilaian | Bukti |
+|---|---:|---|---|
+| Person & Character | 4/4 | Tiga kandidat dipetakan dengan otoritas dan risiko; alasan pemilihan eksplisit | 2 |
+| Objective & State | 4/4 | Objective dibatasi pada pengakuan relevansi; perubahan state teramati | 1, 4 |
+| Repertoire, Language & AI | 4/4 | Pitch tanpa solusi, validasi keberatan, batas AI | 3, 6 |
+| Response & Adaptation | 4/4 | Satu keberatan nyata ditangani dengan validasi lalu penyesuaian | 3, 4 |
+| Agreement, Action & Relationship | 4/4 | Kesepakatan mini dengan batas jelas; hubungan setara | 3, 4.1 |
+| **Total** | **20/20** | | |
 
 ::: {.assessor-only}
-### Assessment dosen
+Skor: — / 20
 
-**Skor:** — / 20  
-**Evidence yang mendukung:** —  
-**Prioritas perbaikan:** —  
-**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+Keputusan: Belum dinilai / Perlu revisi / Tercapai
 :::

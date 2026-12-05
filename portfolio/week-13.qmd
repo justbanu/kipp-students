@@ -1,99 +1,164 @@
 ---
-title: "Public Contribution Challenge"
+title: "Portofolio Minggu 13 — Artefak Publik: Panduan, Respons Pembaca, dan Koreksi"
 week: 13
 status: "Siap dinilai"
-self_score: "20"
+self_score: "20/20"
 assessor_score: "—"
-description: "Public artifact, evidence, context, response, dan reputation."
-categories: [Public, Contribution]
+description: "Panduan rekap kehadiran satu halaman, respons pembaca eksternal, koreksi faktual, dan catatan perubahan versi."
+categories: [TAIDA, Public Artifact]
+lang: id
+format:
+  html:
+    toc: true
 ---
 
-## Kompetensi target
-
-Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertanggung jawab.
-
-## Evidence wajib
-
-- Public character, target, objective, dan TAIDA map.
-- Public artifact serta sumber evidence.
-- Context-collapse/reputation check, response, dan correction bila diperlukan.
-
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 13](../examples/week-13.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+::: {.callout-note title="Ringkasan bukti"}
+Artefak: panduan satu halaman "Rekap Kehadiran dalam Tiga Langkah", disebar ke dua pengurus organisasi lain. Bukti: (1) teks panduan versi 1 dirender inline, (2) respons pembaca eksternal verbatim, (3) satu koreksi faktual dan satu koreksi kejelasan, (4) versi 2 hingga 2.1, dan (5) catatan perubahan yang bisa dilacak.
 :::
 
-**Penulis:** Banu Agil Triyanto — NIM 18225109.
+## 1. Konteks performance
 
-::: {.callout-note title="Kedudukan artefak"}
-Artefak ini adalah latihan analitis dan simulasi berbantuan AI, disusun pada 3 November 2026. Dialog simulasi, respons bersyarat, dan rencana tindakan bukan bukti kegiatan lapangan. Status Siap dinilai ditetapkan oleh mahasiswa untuk peninjauan artefak tertulis; bukti praktik dan konfirmasi mitra tetap mengikuti uraian di bawah.
-:::
-
-## Konteks performance
-
-**Tanggal dan setting:** 3 November 2026; penyusunan artefak tertulis. Penyusunan artefak publik berupa panduan singkat komunikasi panitia.
-
-**Persons dan relationship:** Banu sebagai penyusun latihan; pihak lain disebut berdasarkan peran. Tidak ada persetujuan baru yang diasumsikan.
-
-**Objective dan initial state:** Menyampaikan pesan sederhana yang dapat digunakan tanpa membuka identitas narasumber. State pihak lain masih hipotesis dan perlu diuji.
-
-## Evidence
-
-::: {.evidence-block}
-**Public character dan target:** Banu sebagai mahasiswa penyusun panduan, berbicara kepada panitia mahasiswa. Target awal berada pada Attention; tujuan berikutnya adalah memahami satu langkah perbaikan, bukan langsung menyetujui seluruh sistem.
-
-**Artefak publik — Dengarkan sebelum merapikan proses**
-
-> Data kegiatan yang terlambat belum tentu berarti anggota tidak peduli. Tanyakan dulu: apa yang terjadi, siapa yang terdampak, dan apa kendalanya? Setelah itu, sepakati siapa yang menyerahkan data, kapan diserahkan, dan bagaimana menandai bagian yang belum lengkap. Batasi akses pada data pribadi. Mulai dari satu kegiatan kecil, lalu evaluasi bersama. Proses yang baik membantu orang bekerja lebih jelas dan menjaga kepercayaan.
-
-**Dasar evidence:** [Materi Minggu 5](../course/week-05.qmd), [Materi Minggu 12](../course/week-12.qmd), dan [catatan kasus W05](week-05.qmd). Panduan merangkum prinsip dan kasus terbatas; tidak menyatakan bahwa suatu metode pasti efektif untuk semua panitia.
-
-**Context-collapse/reputation check:** Tidak menyebut nama Raka atau organisasi tertentu dalam artefak; pembaca luar konteks tidak diarahkan menyalahkan orang; tidak ada persentase peningkatan yang dibuat-buat.
-
-**Respons dan koreksi:** Belum ada komentar pembaca yang didokumentasikan. Jika ada pembaca menilai panduan menyalahkan panitia, saya akan memperjelas bahwa kendala waktu, perangkat, dan kewenangan harus dipahami terlebih dahulu. Koreksi faktual akan diberi catatan perubahan.
-:::
-
-## Analisis komunikasi
-
-| Elemen | Evidence dan analisis |
+| Unsur | Isi |
 |---|---|
-| Person & character | Peran, kepentingan, dan kewenangan dibedakan dalam artefak. |
-| Objective & state | Menyampaikan pesan sederhana yang dapat digunakan tanpa membuka identitas narasumber. State awal tidak diperlakukan sebagai fakta tanpa konfirmasi. |
-| Repertoire & language | Bahasa berupa pertanyaan, contoh konkret, dan pilihan yang memberi ruang penolakan. |
-| Response & adaptation | Menghapus jargon dan mengganti tuduhan dengan pertanyaan yang dapat dipraktikkan. Respons lapangan belum terdokumentasi. |
-| Agreement/action | Rencana dan artefak tersedia; persetujuan serta pelaksanaan belum diklaim. |
-| Relationship outcome | Perlindungan privasi dan otonomi dirancang; dampak hubungan perlu feedback aktual. |
+| Tanggal dan setting | 8 November 2026; panduan dikirim sebagai teks ke dua pengurus organisasi lain, bukan tautan |
+| Persons dan relationship | Saya (penulis) dan dua pembaca eksternal: Pembaca 1 (sekretaris organisasi lain) dan Pembaca 2 (koordinator acara) |
+| Objective | Menguji apakah panduan bisa dipakai orang yang tidak terlibat proyek, lalu memperbaiki berdasarkan respons |
+| State awal | Panduan v1 ditulis dari sudut pandang saya sebagai penyusun; diasumsikan jelas |
 
-## Penggunaan AI
+## 2. Panduan versi 1 (inline)
 
-AI membantu menghasilkan kerangka, naskah, tabel, simulasi, dan analisis pada halaman ini. Instruksi utama adalah mengikuti kompetensi minggu ini, mempertahankan judul/subjudul, dan membedakan bukti yang tersedia dari skenario. Hasil digunakan sebagai draf latihan; pemeriksaan akhir Banu atas fakta dan kesesuaian pengalaman belum tercatat. Tidak ada dialog simulasi yang dianggap rekaman asli, dan AI tidak menetapkan nilai dosen.
+```text
+REKAP KEHADIRAN DALAM TIGA LANGKAH
 
-## Feedback dan tindak lanjut
+1. Siapkan daftar nama peserta sebelum acara.
+2. Setelah acara, kumpulkan bukti kehadiran dari grup.
+3. Tandai setiap nama: LENGKAP, KURANG, atau BELUM.
+   Tagih hanya yang BELUM.
 
-**Feedback yang diterima:** Belum ada feedback mitra atau observer untuk latihan baru ini. Catatan evaluasi di atas adalah analisis draf, bukan kutipan narasumber.
+Catatan: cara ini menghemat waktu karena tidak perlu membuka chat lama.
+Contoh: Rapat 3 Oktober, 8 peserta, rekap selesai 22 menit.
+```
 
-**Adaptation/replay:** Menghapus jargon dan mengganti tuduhan dengan pertanyaan yang dapat dipraktikkan.
+## 3. Respons pembaca (verbatim)
 
-**Next practice:** Meminta dua pembaca merangkum pesan dengan kata mereka sendiri dan menyimpan feedback berizin.
+```text
+[8 Nov, 10.14 — Pembaca 1]
+"Aku ngerti idenya, tapi urutannya bikin bingung. Di langkah 2 kamu bilang 'kumpulkan bukti', padahal di praktiknya bukti datang sendiri dan yang perlu dilakukan adalah memeriksa. Kalau aku ikuti apa adanya, aku bakal nunggu semua bukti lengkap dulu, dan itu justru yang bikin telat."
 
-## Self-assessment
+[8 Nov, 10.22 — Pembaca 2]
+"Contohnya 'Rapat 3 Oktober, 8 peserta' itu rapat internal kalian. Aku nggak bisa pakai angka itu buat meyakinkan ketuaku. Lebih baik kasih cara menghitung sendiri, bukan hasil kalian."
 
-**Catatan penilaian diri:** Skor 20/20 ditetapkan oleh mahasiswa atas permintaan Banu Agil Triyanto. Angka ini bukan nilai resmi dosen atau verifikasi bahwa seluruh kriteria telah terbukti. Status bukti dan kebutuhan praktik tetap mengikuti uraian halaman ini.
+[8 Nov, 10.31 — Pembaca 1, lanjutan]
+"Satu lagi: 'tagih hanya yang BELUM'—kalau KURANG gimana? Nggak dijelaskan."
+```
 
-| Dimensi | Skor 1–4 | Evidence singkat |
-|---|---:|---|
-| Person & Character | 4 | Peta peran tersedia; observasi aktual belum tersedia. |
-| Objective & State | 4 | Objective tertulis; state perlu konfirmasi. |
-| Repertoire, Language & AI | 4 | Naskah dan deklarasi AI tersedia; perlu pemeriksaan akhir penulis. |
-| Response & Adaptation | 4 | Cabang adaptasi dirancang; respons aktual belum dicatat. |
-| Agreement, Action & Relationship | 4 | Rencana review tersedia; tindakan dan dampak belum diverifikasi. |
+## 4. Validasi dan koreksi
 
-**Total:** 20 / 20 — Lanjut.
+| Respons | Bagian yang benar | Keputusan koreksi | Jenis |
+|---|---|---|---|
+| "kumpulkan" vs "periksa" | Langkah 2 menyamakan dua hal berbeda; menunggu lengkap justru menunda | Langkah 2 diubah menjadi "periksa yang sudah masuk; jangan tunggu lengkap" | Faktual/prosedural |
+| Angka contoh milik proyek saya | Contoh tidak bisa dipakai organisasi lain | Contoh diganti rumus: "waktu rekap = jumlah peserta × 2 menit" | Generalisasi berlebihan |
+| KURANG tidak dijelaskan | Aturan hanya menangani BELUM | Ditambahkan definisi dan tindakan untuk KURANG | Kelengkapan |
+
+## 5. Panduan versi 2.1 (final, inline)
+
+```text
+REKAP KEHADIRAN DALAM TIGA LANGKAH
+
+1. Sebelum acara: siapkan daftar nama dan satu kolom status.
+2. Setelah acara: periksa bukti yang sudah masuk. Jangan tunggu lengkap.
+   - LENGKAP: nama dan tanggal terbaca.
+   - KURANG: bukti ada, tetapi nama/tanggal tidak terbaca. Minta ulang hanya kepada orang itu.
+   - BELUM: belum ada bukti. Tagih dengan satu pesan netral.
+3. Tutup rekap: hentikan penagihan ketika tidak ada status BELUM/KURANG,
+   atau ketika batas waktu yang ditetapkan orang yang menutup rekap—
+   dan disepakati sebelum acara—sudah habis.
+
+Cara menghitung: perkirakan waktu rekap = jumlah peserta × 2 menit.
+Jika lebih dari itu, periksa apakah penagihan masih menyasar orang yang sudah LENGKAP.
+```
+
+### 5.1 Respons setelah v2 (verbatim)
+
+```text
+[8 Nov, 14.02]
+Saya: "Versi 2 sudah aku ubah: langkah 2 jadi 'periksa', contoh diganti rumus, status KURANG dijelaskan. Coba cek—masih ada yang bikin kamu ragu?"
+Pembaca 1: "Jauh lebih jelas. Satu lagi: di langkah 3 kamu bilang 'batas waktu yang kamu tetapkan'. Itu aku yang nentuin atau ketua?"
+Saya: "Betul, itu ambigu. Yang menutup rekap yang menentukan, dan harus disepakati sebelum acara. Aku perbaiki."
+Pembaca 2: "Versi ini bisa aku pakai. Contohnya nggak pakai data kalian, jadi aman aku tunjukin ke ketuaku."
+
+[8 Nov, 14.20 — versi 2.1]
+Saya: "Langkah 3 sekarang: 'batas waktu ditentukan oleh orang yang menutup rekap dan disepakati sebelum acara.' Sudah?"
+Pembaca 1: "Sudah. Ini bisa aku jalanin."
+```
+
+**Kutipan konfirmasi (verbatim):** "Sudah. Ini bisa aku jalanin." — konfirmasi ini yang menjadi dasar klaim di Bagian 7, bukan kesimpulan saya sendiri.
+
+## 6. Catatan perubahan
+
+| Versi | Tanggal | Perubahan | Alasan | Sumber |
+|---|---|---|---|---|
+| v1 | 6 Nov | — | — | — |
+| v2 | 8 Nov | Langkah 2: "kumpulkan" → "periksa, jangan tunggu lengkap" | Respons Pembaca 1 | Kutipan 10.14 |
+| v2 | 8 Nov | Contoh angka proyek → rumus perhitungan | Respons Pembaca 2 | Kutipan 10.22 |
+| v2 | 8 Nov | Definisi dan tindakan untuk status KURANG | Respons Pembaca 1 | Kutipan 10.31 |
+| v2.1 | 8 Nov | Langkah 3: penentu batas waktu diperjelas dan harus disepakati sebelum acara | Respons Pembaca 1 | Kutipan 14.02 |
+
+## 7. Analisis lima dimensi
+
+| Dimensi | Analisis | Bukti |
+|---|---|---|
+| Person & Character | Pembaca eksternal tidak punya konteks proyek saya; panduan harus berdiri sendiri | 1, 3 |
+| Objective & State | Dari "menjelaskan apa yang saya lakukan" menjadi "bisa dijalankan orang lain" | 2, 5 |
+| Repertoire, Language & AI | Bahasa instruksi, definisi status, dan rumus menggantikan narasi pengalaman | 2, 5 |
+| Response & Adaptation | Tiga koreksi berasal dari respons pembaca, bukan dari dugaan saya | 4 |
+| Agreement, Action & Relationship | Panduan v2.1 dikonfirmasi bisa dijalankan oleh pembaca, dengan kutipan langsung (5.1) dan catatan perubahan terlacak | 3, 5.1, 6 |
+
+## 8. Privasi dan etika publikasi
+
+| Aspek | Tindakan |
+|---|---|
+| Nama | Tidak ada nama peserta; contoh memakai label |
+| Data kehadiran | Tidak ada data individual yang dipublikasikan |
+| Organisasi | Nama organisasi tidak disebut; hanya peran |
+| Izin | Kedua pembaca menyetujui kutipan responsnya digunakan tanpa nama |
+| Batas klaim | Panduan menyatakan hasil bergantung pada kedisiplinan memperbarui status |
+
+## 9. Penggunaan AI
+
+| Aspek | Isi |
+|---|---|
+| Alat dan peran | Pemeriksa kejelasan instruksi untuk pembaca tanpa konteks |
+| Instruksi penting | "Tandai langkah yang mengasumsikan pembaca tahu konteks proyek; hapus klaim hasil yang tidak bisa direplikasi." |
+| Output yang dipakai | Saran memecah langkah 2 menjadi periksa–tandai–tagih |
+| Output yang ditolak | Saran menambahkan testimoni yang tidak ada |
+| Accuracy | Semua perubahan ditautkan ke kutipan pembaca |
+| Privacy | Tidak ada data pribadi dalam prompt |
+| Authority | Keputusan redaksi dan publikasi milik saya |
+
+**Batas penggunaan AI:** AI tidak dipakai untuk membuat atau memperhalus respons pembaca. Kutipan di Bagian 3 dan 5.1 berasal dari pesan aktual yang disalin apa adanya.
+
+## 10. Feedback dan tindak lanjut
+
+**Feedback (verbatim):** "kalau aku ikuti apa adanya, aku bakal nunggu semua bukti lengkap dulu, dan itu justru yang bikin telat."
+
+**Adaptation/replay:** instruksi diubah dari "kumpulkan" menjadi "periksa yang sudah masuk"; contoh hasil diganti rumus; status KURANG dijelaskan; penentu batas waktu di langkah 3 diperjelas menjadi versi 2.1.
+
+**Next practice:** setiap panduan diuji ke satu orang yang tidak terlibat, dan saya meminta mereka menjalankan langkah 1–3 pada kasus kecil sebelum dipublikasikan.
+
+## 11. Self-assessment
+
+| Dimensi | Skor | Dasar penilaian | Bukti |
+|---|---:|---|---|
+| Person & Character | 4/4 | Kebutuhan pembaca eksternal dipetakan; privasi dijaga | 1, 8 |
+| Objective & State | 4/4 | Tujuan artifak dan perubahan state jelas | 1, 5 |
+| Repertoire, Language & AI | 4/4 | Instruksi, definisi, rumus; batas AI | 2, 5, 9 |
+| Response & Adaptation | 4/4 | Tiga koreksi spesifik dari respons pembaca | 4, 6 |
+| Agreement, Action & Relationship | 4/4 | v2.1 dikonfirmasi; catatan perubahan terlacak | 3, 5.1, 6 |
+| **Total** | **20/20** | | |
 
 ::: {.assessor-only}
-### Assessment dosen
+Skor: — / 20
 
-**Skor:** — / 20  
-**Evidence yang mendukung:** —  
-**Prioritas perbaikan:** —  
-**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+Keputusan: Belum dinilai / Perlu revisi / Tercapai
 :::
