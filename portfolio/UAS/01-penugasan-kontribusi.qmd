@@ -4,11 +4,24 @@ title: "Penugasan dan Kontribusi"
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/01-penugasan-kontribusi.qmd)
 
+**Tim 01 · AI for Learning.** Wawancara dan uji pengguna dilakukan pada 6 Desember 2026. PR P-L01 digabung pada 7 Desember 2026. [Repositori resmi KIPP Triune Academic Commons](https://github.com/azral1962/kipp-triune-academic-commons)
 
-**Tim, tema, periode dan tautan repo resmi:** [Isi].
+## Kebutuhan pengguna
+
+Pada 6 Desember 2026, Rosianna, Tirta, dan Athaillah mewawancarai tiga calon pengguna (R01–R03). Mereka belum pernah belajar probabilitas dan statistika secara formal dan meminta contoh konkret untuk memahami persoalan peluang. Salah satu pola yang dicatat adalah kecenderungan membaca persentase keluaran suatu sistem sebagai peluang langsung suatu kejadian. Tim memakai contoh tes positif untuk membedakan peluang hasil tes jika kondisi sudah diketahui dari peluang kondisi jika hasil tes sudah diketahui. [Ringkasan wawancara anonim di C-L01](https://github.com/azral1962/kipp-triune-academic-commons/blob/8b56ec1b51b92655cb92ef36ea13d4199956ceb3/topics/01-ai-learning/04-case-studies/01-04-01-c-l01.qmd#L49-L53)
+
+## Penugasan Tim 01
 
 | ID artefak / alur belajar | Kebutuhan pengguna dan bukti discovery | Penulis/peran tiap anggota | Issue dan PR | Status |
 |---|---|---|---|---|
-| [Isi] | [Ringkas temuan minimal 3 calon pengguna per tim] | [Isi] | [Tautkan] | [Isi status dan kendala] |
+| **K-L01** · Prinsip belajar efektif menggunakan AI | Pengguna perlu acuan untuk belajar aktif dan memeriksa penalaran AI. Modul dipakai sebagai acuan konsep pada sesi C-L01. | **Farrel Garuda Haryono** menyusun modul konsep dan latihan. | [PR #23](https://github.com/azral1962/kipp-triune-academic-commons/pull/23) | Sudah digabung. Review masuk dan perubahan pada petunjuk pemilihan penyebut serta tampilan kunci latihan tercatat di PR. |
+| **S-L01 (01.02.01)** · Belajar satu konsep sulit dengan bantuan AI | Pengguna butuh langkah konkret untuk menata informasi peluang dan tahu kapan latihan dengan AI dapat diakhiri. | **Agastya Tristan Dhaniswara** menyusun tutorial dan merevisi petunjuk penggunaan tutor. | [PR #46](https://github.com/azral1962/kipp-triune-academic-commons/pull/46) | Sudah digabung. Setelah tutor terus memberi soal lanjutan dalam contoh uji, petunjuk diperjelas agar mahasiswa dapat berhenti setelah menjawab dan mengecek jawabannya. |
+| **P-L01 (01.03.01)** · Socratic AI Tutor | Pengguna perlu petunjuk saat buntu atau tertukar arah peluang. Tutor mengajukan satu pertanyaan per giliran agar mahasiswa dapat menentukan penyebut dan menghitung sendiri. | **Banu Agil Triyanto** menyusun prompt, contoh respons, pembanding, kriteria uji, dan revisi setelah review. | [PR #24](https://github.com/azral1962/kipp-triune-academic-commons/pull/24) · Issue belum ditautkan di PR. | Sudah digabung. Review Tim 02 ditindaklanjuti. Uji pengguna C-L01 memakai v0.4, sedangkan v0.6 memiliki catatan uji skenario. |
+| **C-L01 (01.04.01)** · Mengukur peningkatan pemahaman satu konsep | Tim perlu mengetahui apakah mahasiswa bisa menyelesaikan soal sendiri dan mendeteksi kesalahan AI. Bukti mencakup tiga wawancara dan satu sesi uji dengan empat mahasiswa di luar Tim 01–02. | **Rosianna Maria Aviv Silalahi** menyusun kasus, menyesuaikan instrumen, dan menilai jawaban bersama Tim 02. **Tirta Wening Putri Harsono** merekrut peserta, menguji Form A, dan memfasilitasi sesi. **Athaillah Akmalu Ramadhan** mencatat sesi dan mengolah hasil pre-test serta post-test. | [PR #61](https://github.com/azral1962/kipp-triune-academic-commons/pull/61) · PR mencatat bahwa kasus tidak memakai Issue. | Draf. Uji pengguna tercatat. Tim mengusulkan uji ulang karena soal mendeteksi kesalahan chatbot masih sulit. |
+| **Learning Path 01** · AI for Learning | Pengguna perlu urutan dari konsep, latihan dengan tutor, sampai pemeriksaan pemahaman. Versi ringkas dipakai pada sesi C-L01. | **Rosianna Maria Aviv Silalahi** menyusun alur bersama **Winda Naila Nur Aisyah** dari Tim 02, memakai artefak kedua tim. | [PR #63](https://github.com/azral1962/kipp-triune-academic-commons/pull/63) · PR mencatat bahwa alur tidak memakai Issue. | Draf. Hasil sesi uji dan komentar review tersedia di PR. |
 
-Cantumkan bagian yang Anda kerjakan dan tautkan perubahan yang dapat diperiksa. Status PR dan status review ditulis sesuai kenyataan.
+## Kontribusi saya
+
+Saya menyusun P-L01 dan menguji bagaimana tutor merespons miskonsepsi, data yang kurang, dan permintaan untuk langsung memberikan jawaban akhir. Setelah [review Tim 02](https://github.com/azral1962/kipp-triune-academic-commons/pull/24#pullrequestreview-6210881525), saya memisahkan pedoman Bayes dari instruksi umum, lalu memperjelas format soal dan upaya mahasiswa di v0.6. [Commit tindak lanjut review](https://github.com/azral1962/kipp-triune-academic-commons/pull/24/commits/43210dd400d13f28bec860b9427d11f685c8a873) · [Commit v0.6](https://github.com/azral1962/kipp-triune-academic-commons/pull/24/commits/d4fb5d7986af84df702e33dae21d6c3992edb17b)
+
+Saya juga mereview P-P02 untuk Tim 12 dengan memeriksa aturan bobot, format tahap Learn, dan keterlacakan akar penyebab saat serah terima. Ringkasan tanggapan Tim 12 dan hasil uji P-L01 tercatat di halaman review. [Komentar review saya](https://github.com/azral1962/kipp-triune-academic-commons/pull/28#pullrequestreview-6210283350) · [Review, Uji Pengguna, dan Revisi](02-review-dan-uji.qmd)

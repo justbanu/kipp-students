@@ -1,17 +1,33 @@
 ---
 title: "Portfolio UAS — KIPP Triune Academic Commons"
-status: "Belum dimulai"
+status: "Dalam pengerjaan"
 ---
 
 Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.
 
-**Tim, anggota/NIM, tema, repo resmi, periode dan status:** [Isi].
+- **Tim dan tema** · Tim 01, AI for Learning.
+- **Repositori resmi** · [KIPP Triune Academic Commons](https://github.com/azral1962/kipp-triune-academic-commons).
+- **Periode yang tercatat** · Pengujian dan review pada 5–6 Desember 2026. PR P-L01 digabung pada 7 Desember 2026. [Bukti kegiatan](bukti/README.md)
+- **Status portofolio** · Dalam pengerjaan. Bukti kontribusi, review, dan uji P-L01 sudah tersedia. Bukti showcase dan refleksi anggota belum terisi.
 
+## Anggota Tim 01
+
+- Rosianna Maria Aviv Silalahi
+- Tirta Wening Putri Harsono
+- Athaillah Akmalu Ramadhan
+- Farrel Garuda Haryono
+- Agastya Tristan Dhaniswara
+- Banu Agil Triyanto (NIM {{< var student.id >}})
+
+## Isi portofolio
 
 - [Penugasan dan Kontribusi](01-penugasan-kontribusi.qmd)
 - [Review, Uji Pengguna, dan Revisi](02-review-dan-uji.qmd)
 - [Showcase dan Hasil](03-showcase.qmd)
 - [Refleksi Individual](04-refleksi-individual.qmd)
+- [Paper UAS — Socratic AI Tutor](paper.qmd)
+- [Slide UAS — Socratic AI Tutor](slides.qmd)
+- [Bukti kontribusi dan review di GitHub](bukti/README.md)
 
 ## Pemeriksaan submisi
 

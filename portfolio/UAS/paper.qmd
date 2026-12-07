@@ -1,0 +1,39 @@
+---
+title: "Socratic AI Tutor untuk Latihan Peluang Bersyarat"
+author: "Banu Agil Triyanto · Tim 01"
+lang: id
+format:
+  html: default
+  pdf:
+    pdf-engine: xelatex
+    papersize: a4
+    fontsize: 11pt
+    geometry: margin=24mm
+    toc: false
+---
+
+## Masalah yang dihadapi mahasiswa
+
+“Kalau tesnya positif, berarti peluang orang itu punya kondisi X 80%.” Jawaban ini terdengar masuk akal ketika soal menyebut bahwa 80% orang dengan kondisi X mendapat hasil positif. Angka 80% menjelaskan peluang tes positif pada kelompok yang sudah diketahui punya kondisi X. Pertanyaan latihan berjalan ke arah sebaliknya. Dari semua orang yang hasil tesnya positif, berapa bagian yang memang punya kondisi X?
+
+Paper ini ditujukan kepada mahasiswa yang baru belajar probabilitas dan memakai chatbot untuk berlatih. Ketika chatbot langsung memberi angka akhir, mahasiswa kehilangan kesempatan untuk menemukan di mana penalarannya berbelok. Uji pembanding P-L01 memperlihatkan masalah lain. Pada skenario miskonsepsi, asisten belajar dengan instruksi umum memakai perhitungan yang sama untuk kedua arah peluang. Mahasiswa perlu memeriksa alasan di balik jawaban chatbot, terutama ketika jawabannya terdengar meyakinkan.
+
+## Kontribusi saya di Academic Commons
+
+Saya menyusun **P-L01 Socratic AI Tutor**, sebuah prompt yang meminta asisten AI mengajukan satu pertanyaan penuntun per giliran. Mahasiswa memasukkan soal, tujuan belajar, dan langkah yang sudah dicoba. Tutor memakai langkah tersebut untuk menentukan pertanyaan berikutnya. Pada contoh tes positif, pertanyaan penuntunnya bisa berbunyi, “Berapa jumlah semua orang yang mendapat hasil positif?” Mahasiswa lalu menjumlahkan 80 hasil positif dari kelompok dengan X dan 180 hasil positif dari kelompok tanpa X. Setelah menemukan penyebut 260, mahasiswa bisa menghitung sendiri peluang yang ditanya, yaitu 80/260 atau sekitar 30,8%.
+
+Saya menyiapkan contoh respons, pembanding, dan kriteria lulus agar pembaca bisa memeriksa prompt ini dengan soal yang sama. Kriteria untuk skenario miskonsepsi memeriksa apakah tutor membedakan kedua arah peluang, mengarahkan mahasiswa ke kelompok semua hasil positif, dan menahan jawaban akhir. Setelah menerima review Tim 02, saya memisahkan pedoman peluang bersyarat sebagai bagian opsional serta memperjelas informasi yang perlu diberikan mahasiswa dan format balasan tutor pada v0.6. Kontribusi dan revisi tersebut tercatat di [PR #24](https://github.com/azral1962/kipp-triune-academic-commons/pull/24) dan [review Tim 02](https://github.com/azral1962/kipp-triune-academic-commons/pull/24#pullrequestreview-6210881525).
+
+{{< pagebreak >}}
+
+## Hasil uji dan batasnya
+
+Pada uji dengan soal sintetis di Apple Foundation Models, respons pertama tutor v0.4 memenuhi kriteria isi pada empat dari empat skenario. Asisten dengan instruksi umum tidak memenuhi kriteria pada keempat skenario. Selain miskonsepsi, skenario mencakup melanjutkan langkah yang sudah benar, meminta klarifikasi ketika data kurang, dan menanggapi permintaan langsung atas jawaban akhir. Hasil ini menggambarkan respons pertama pada model dan skenario tersebut. Catatan pengujian tersedia di [artefak P-L01](https://github.com/azral1962/kipp-triune-academic-commons/blob/b6d7d0236d2077187947d3d685c7aca4623c4146/topics/01-ai-learning/03-ai-prompts/01-03-01-p-l01.qmd).
+
+Pada 6 Desember 2026, tim memakai P-L01 v0.4 di Gemini web dalam sesi uji empat peserta. Rata-rata skor berubah dari 3 menjadi 7,5 pada skala 10. Dua peserta memenuhi seluruh kriteria, dan soal yang meminta peserta mengenali kesalahan chatbot masih menjadi titik lemah. Skor sesi ini belum cukup untuk menyimpulkan bahwa prompt menjadi penyebab kenaikan atau bahwa hasilnya berlaku untuk kelas yang lebih besar. Angka tersebut berasal dari v0.4, sedangkan revisi v0.6 memerlukan uji pengguna tersendiri. Rancangan penilaian dan hasilnya dicatat dalam [PR kasus C-L01](https://github.com/azral1962/kipp-triune-academic-commons/pull/61).
+
+## Cara mencoba dan tindak lanjut
+
+Untuk mencobanya, buka artefak P-L01 dan masukkan satu soal latihan beserta langkah yang sudah dikerjakan. Tanggapi satu pertanyaan tutor, lalu tulis alasan pemilihan pembilang dan penyebut sebelum melihat jawaban acuan. Untuk uji berikutnya, gunakan v0.6 dalam percakapan beberapa giliran dan minta peserta memeriksa satu jawaban chatbot yang sengaja keliru. Catat apakah peserta bisa menemukan dan menjelaskan letak kesalahannya. Setelah itu, tambahkan temuan ke catatan uji di Academic Commons agar pengguna lain bisa mengulang pemeriksaannya.
+
+**Catatan penggunaan AI.** Codex membantu penyusunan prompt, skenario sintetis, kriteria uji, dan draf paper. Apple Foundation Models dan Gemini menghasilkan respons yang diperiksa dalam pengujian artefak. Perhitungan acuan pada contoh memungkinkan pembaca memeriksa jawaban tutor secara mandiri.

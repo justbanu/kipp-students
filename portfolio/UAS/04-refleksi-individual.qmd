@@ -4,12 +4,9 @@ title: "Refleksi Individual"
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/04-refleksi-individual.qmd)
 
+## Banu Agil Triyanto · 18225109
 
-Ulangi untuk setiap anggota atau tautkan halaman refleksi masing-masing.
-
-## [Nama — NIM]
-
-- **Kontribusi:** [Peran, keputusan dan pekerjaan sendiri; tautkan Issue, PR, komentar atau bukti uji].
-- **Komunikasi dan kolaborasi:** [Satu percakapan, review, atau masukan pengguna yang mengubah keputusan Anda].
-- **Integritas AI:** [Bantuan yang dipakai atau ditolak, cara memeriksa, keterbatasan; nyatakan bila tidak digunakan].
-- **Pembelajaran:** [Apa yang berubah dan satu langkah perbaikan yang dapat diperiksa].
+- **Kontribusi.** Saya menyusun P-L01 Socratic AI Tutor, contoh soal, dan kriteria uji. Saya memilih satu pertanyaan penuntun per giliran agar mahasiswa tetap mengerjakan langkahnya sendiri. Pada soal peluang bersyarat, saya memeriksa apakah tutor mengarahkan mahasiswa ke kelompok semua hasil positif ketika mahasiswa keliru memakai angka 80% sebagai jawaban. Saya juga mereview P-P02 untuk Tim 12 dan menunjukkan dengan contoh hitungan bagaimana bobot negatif bisa membalik pengaruh sebuah kriteria pada skor total. [PR P-L01](https://github.com/azral1962/kipp-triune-academic-commons/pull/24) · [Review P-P02](https://github.com/azral1962/kipp-triune-academic-commons/pull/28#pullrequestreview-6210283350)
+- **Komunikasi dan kolaborasi.** Tim 02 menunjukkan bahwa instruksi awal terlalu khusus untuk soal Bayes dan belum cukup jelas ketika mahasiswa belum punya upaya. Saya menjadikan pedoman Bayes opsional di v0.5, lalu memisahkan kolom soal dan upaya di v0.6. Masukan itu membuat saya memasukkan percakapan dua giliran tentang hukum Ohm ke pengujian. Di salah satu uji lokal, tutor mengubah nilai hambatan pada giliran awal. Temuan itu memberi saya kasus konkret untuk diperiksa lagi setelah revisi. [Review Tim 02](https://github.com/azral1962/kipp-triune-academic-commons/pull/24#pullrequestreview-6210881525) · [Riwayat revisi](https://github.com/azral1962/kipp-triune-academic-commons/pull/24/commits)
+- **Integritas AI.** Codex membantu menyusun draf prompt, skenario sintetis, kriteria uji, dan draf refleksi ini. Apple Foundation Models dan Gemini menghasilkan respons yang saya bandingkan dengan kriteria dan hitungan acuan. Untuk contoh tes positif, saya memakai 80 hasil positif dengan X dari total 260 hasil positif. Respons pembanding yang memakai hitungan sama untuk dua arah peluang saya catat sebagai kegagalan. Hasil uji bisa berubah menurut model dan skenario. Karena uji pengguna C-L01 memakai v0.4, saya membatasi klaim tentang v0.6 pada uji respons yang tercatat. [Catatan uji P-L01](https://github.com/azral1962/kipp-triune-academic-commons/blob/b6d7d0236d2077187947d3d685c7aca4623c4146/topics/01-ai-learning/03-ai-prompts/01-03-01-p-l01.qmd) · [Uji pengguna C-L01](https://github.com/azral1962/kipp-triune-academic-commons/pull/61)
+- **Pembelajaran.** Saya memisahkan penilaian format dan isi setelah melihat bahwa tutor bisa memberi satu pertanyaan sesuai format sambil mengubah data soal. Langkah berikutnya adalah menguji v0.6 dengan 1–2 mahasiswa di luar tim. Pada satu latihan dua giliran, saya akan mencatat apakah tutor mempertahankan angka asli dan apakah mahasiswa bisa menunjukkan serta menjelaskan satu kesalahan chatbot tanpa bantuan. Saya akan menautkan hasilnya di catatan uji. [Hasil dan tindak lanjut](03-showcase.qmd)

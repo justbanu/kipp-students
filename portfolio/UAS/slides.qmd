@@ -1,0 +1,127 @@
+---
+title: "Socratic AI Tutor"
+subtitle: "Latihan peluang bersyarat dengan satu pertanyaan per giliran"
+author: "Banu Agil Triyanto, Tim 01"
+lang: id
+format:
+  revealjs:
+    theme: simple
+    width: 1280
+    height: 720
+    margin: 0.08
+    center: false
+    slide-number: c/t
+    transition: none
+    toc: false
+---
+
+## Jika tesnya positif, apakah peluangnya 80%?
+
+Dari **1.000 orang**, 100 memiliki kondisi X.
+
+| Kelompok | Peluang hasil tes positif |
+|---|---:|
+| Memiliki X | 80% |
+| Tidak memiliki X | 20% |
+
+**Pertanyaan untuk audiens:** Jika seseorang mendapat hasil positif, kelompok mana yang harus kita pakai sebagai penyebut?
+
+::: {.notes}
+Target dan Attention. Demo ditujukan kepada mahasiswa yang baru belajar peluang bersyarat. Tiga calon pengguna yang diwawancarai meminta contoh konkret. Beri audiens waktu memilih penyebut sebelum lanjut. Angka pada soal ini sintetis.
+:::
+
+## Tutor meminta mahasiswa menentukan penyebut
+
+**Upaya mahasiswa**
+
+> Saya menjawab 80% karena tes mendeteksi 80% kasus dengan X.
+
+**Petunjuk tutor v0.4**
+
+Tutor mengoreksi arah peluang, lalu bertanya berapa jumlah semua hasil positif.
+
+[Respons aktual pada uji miskonsepsi](https://github.com/azral1962/kipp-triune-academic-commons/blob/b6d7d0236d2077187947d3d685c7aca4623c4146/topics/01-ai-learning/03-ai-prompts/01-03-01-p-l01.qmd#L79-L85)
+
+::: {.notes}
+Interest. Tunjukkan isian prompt: soal, tujuan belajar, dan upaya mahasiswa. Parafrase respons aktual pada slide ini. Pada demo langsung dengan v0.6, respons dapat berbeda. Tahan jawaban acuan sampai audiens mencoba.
+:::
+
+## Penyebutnya semua hasil positif
+
+| Kelompok | Jumlah orang | Hasil positif |
+|---|---:|---:|
+| Memiliki X | 100 | 80 |
+| Tidak memiliki X | 900 | 180 |
+| **Total** | **1.000** | **260** |
+
+**80 dari 260 hasil positif berasal dari kelompok dengan X, sekitar 30,8%.**
+
+::: {.notes}
+Tunjukkan bagaimana tabel membedakan 80 dari 100 orang dengan X dan 80 dari 260 orang dengan tes positif. Minta audiens menjelaskan mengapa kelompok penyebut berubah.
+:::
+
+## Kontribusi saya pada P-L01
+
+Saya menyusun prompt tutor, contoh respons, dan kriteria uji untuk **P-L01 (01.03.01)**.
+
+Setelah review Tim 02, saya:
+
+- menjadikan pedoman Bayes opsional agar prompt bisa dicoba pada materi lain
+- memisahkan isian **Soal** dan **Upaya** pada v0.6
+- mencatat kriteria isi dan format secara terpisah
+
+[PR #24 dan riwayat revisi](https://github.com/azral1962/kipp-triune-academic-commons/pull/24) · [Review Tim 02](https://github.com/azral1962/kipp-triune-academic-commons/pull/24#pullrequestreview-6210881525)
+
+::: {.notes}
+PR #24 digabung pada 7 Desember 2026. Reviewer juga menyarankan pembanding Sokratik sederhana dan percakapan lanjutan. Saya menguji contoh dua giliran tentang hukum Ohm.
+:::
+
+## Tes skenario dan uji pengguna
+
+::: {.columns}
+::: {.column width="48%"}
+### Tes skenario tutor
+
+Di Apple Foundation Models, **4 dari 4** respons awal v0.4 memenuhi kriteria isi. Pembanding lulus **0/4**.
+:::
+
+::: {.column width="48%"}
+### Sesi belajar C-L01
+
+Skor rata-rata empat peserta naik dari **3 ke 7,5/10**. Dua peserta memenuhi semua kriteria.
+:::
+:::
+
+Sesi C-L01 memakai beberapa bahan, termasuk **P-L01 v0.4**. Mengenali kesalahan chatbot masih sulit bagi peserta.
+
+[Catatan tes skenario](https://github.com/azral1962/kipp-triune-academic-commons/blob/b6d7d0236d2077187947d3d685c7aca4623c4146/topics/01-ai-learning/03-ai-prompts/01-03-01-p-l01.qmd#L119-L126) · [Catatan uji C-L01](https://github.com/azral1962/kipp-triune-academic-commons/pull/61)
+
+::: {.notes}
+Desire. Hasil kiri mengukur respons model terhadap soal sintetis. Hasil kanan mengukur peserta sebelum dan sesudah satu sesi alur belajar dengan beberapa bahan. Jumlah peserta kecil dan kenaikan skor belum bisa dikaitkan khusus dengan P-L01. Pada uji lokal v0.6, kriteria isi terpenuhi pada 5 dari 6 respons. Tutor mengubah nilai hambatan dalam satu contoh fisika. Sesi empat peserta memakai v0.4.
+:::
+
+## Peran II, CI, dan AI
+
+| Peran | Bukti pada P-L01 |
+|---|---|
+| **II** · Kecerdasan individual | Saya menyusun kriteria uji dan menghitung jawaban acuan. Mahasiswa memilih penyebut sendiri. |
+| **CI** · Kecerdasan kolektif | Tim 02 memberi review. Tim 01 dan 02 menguji alur belajar pada C-L01. |
+| **AI** · Kecerdasan artifisial | Apple Foundation Models dan Gemini memberi respons yang diperiksa dengan kriteria dan kunci. |
+
+::: {.notes}
+Codex membantu mendraf prompt, skenario sintetis, kriteria, dan slide. Saya memakai kunci dan hitungan acuan untuk menilai petunjuk tutor. Respons yang keliru tetap tercatat sebagai contoh kegagalan.
+:::
+
+## Coba satu soal dengan angka berbeda
+
+1. Buka [prompt P-L01 v0.6](https://github.com/azral1962/kipp-triune-academic-commons/blob/b6d7d0236d2077187947d3d685c7aca4623c4146/topics/01-ai-learning/03-ai-prompts/01-03-01-p-l01.qmd#L19) dan masukkan soal beserta upaya sendiri.
+2. Jawab satu pertanyaan tutor, lalu jelaskan alasan pemilihan penyebut.
+3. Cocokkan petunjuk dan perhitungan dengan soal asli serta kunci.
+
+**Uji berikutnya:** catat apakah tutor mempertahankan angka pada soal dan apakah peserta bisa menjelaskan kesalahan chatbot.
+
+[Paper UAS](paper.qmd) · [Review dan uji](02-review-dan-uji.qmd)
+
+::: {.notes}
+Action. Minta satu peserta menjelaskan pilihannya. Untuk uji lanjut v0.6, rencanakan satu latihan lebih dari satu giliran dan satu soal yang meminta peserta mengenali kesalahan chatbot tanpa bantuan.
+:::

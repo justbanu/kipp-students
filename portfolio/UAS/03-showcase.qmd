@@ -4,7 +4,33 @@ title: "Showcase dan Hasil"
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/03-showcase.qmd)
 
+## Demo P-L01 · Socratic AI Tutor
 
-**Tautan artefak/katalog dan bahan atau bukti showcase:** [Isi].
+**Artefak dan bahan showcase** · [P-L01 (01.03.01)](https://github.com/azral1962/kipp-triune-academic-commons/blob/b6d7d0236d2077187947d3d685c7aca4623c4146/topics/01-ai-learning/03-ai-prompts/01-03-01-p-l01.qmd) · [Paper UAS](paper.qmd) · [Slide UAS P-L01](slides.qmd) · [Bahan showcase Tim 01–02 di PR #64](https://github.com/azral1962/kipp-triune-academic-commons/pull/64/commits/43e045a77c4fd972969c59c41a836e86e42c66ed)
 
-Jelaskan kebutuhan pengguna, peragakan penggunaan artefak, perlihatkan hasil uji, perubahan, dampak dan keterbatasan. Tunjukkan TAIDA dalam penyajian serta peran II, CI dan AI. Catat pertanyaan dan saran dari tim lain, jawaban, dan tindak lanjut.
+**Target.** Mahasiswa yang baru belajar peluang bersyarat dan membutuhkan petunjuk saat mengerjakan latihan. Tiga calon pengguna yang diwawancarai meminta contoh konkret dan cenderung membaca persentase keluaran suatu sistem sebagai peluang langsung suatu kejadian. [Ringkasan wawancara C-L01](https://github.com/azral1962/kipp-triune-academic-commons/blob/8b56ec1b51b92655cb92ef36ea13d4199956ceb3/topics/01-ai-learning/04-case-studies/01-04-01-c-l01.qmd#L49-L53)
+
+**Attention.** Dari 1.000 orang, 100 memiliki kondisi X. Tes positif pada 80% orang dengan X dan 20% orang tanpa X. Jika hasil tes seseorang positif, apakah peluang ia memiliki X adalah 80%? Minta audiens memilih penyebut sebelum jawaban dibahas.
+
+**Interest.** Masukkan soal dan upaya mahasiswa, “Saya menjawab 80% karena tes mendeteksi 80% kasus dengan X.” Pada uji v0.4, tutor menunjukkan bahwa 80% berlaku untuk arah peluang sebaliknya, lalu menanyakan jumlah semua kasus positif. Ajak audiens menghitung 80 hasil positif dari kelompok dengan X dan 180 dari kelompok tanpa X. Jawaban acuannya `80/260 ≈ 30,8%`. Langkah yang dilatih adalah menentukan kelompok pembanding. [Contoh respons aktual v0.4](https://github.com/azral1962/kipp-triune-academic-commons/blob/b6d7d0236d2077187947d3d685c7aca4623c4146/topics/01-ai-learning/03-ai-prompts/01-03-01-p-l01.qmd#L79-L85)
+
+**Desire.** Mahasiswa mendapat petunjuk untuk melanjutkan langkahnya dan bisa menjelaskan sendiri alasan pemilihan penyebut. Dalam sesi alur belajar C-L01 dengan empat peserta, skor rata-rata naik dari 3 menjadi 7,5 dari 10 dan dua peserta memenuhi semua kriteria. Sesi memakai beberapa bahan, termasuk P-L01 v0.4. Skor itu menggambarkan hasil sesi secara keseluruhan, sementara mendeteksi kesalahan chatbot masih menjadi titik lemah. [Catatan hasil uji C-L01](https://github.com/azral1962/kipp-triune-academic-commons/pull/61)
+
+**Action.** Coba P-L01 v0.6 pada satu soal dengan angka berbeda. Masukkan upaya sendiri, jawab satu pertanyaan tutor, lalu cocokkan alasan dan hasil perhitungan dengan kunci. Untuk uji lanjut, catat apakah tutor tetap memakai data soal asli dan apakah mahasiswa dapat menjelaskan satu kesalahan AI secara mandiri.
+
+## Hasil revisi dan peran II, CI, dan AI
+
+- **II · Kecerdasan individual.** Saya menyusun prompt dan skenario uji, menghitung jawaban acuan, serta membandingkan respons dengan kriteria isi dan format. Dalam demo, mahasiswa memperlihatkan penalarannya lewat pilihan pembilang dan penyebut. [Riwayat kontribusi PR #24](https://github.com/azral1962/kipp-triune-academic-commons/pull/24/commits)
+- **CI · Kecerdasan kolektif.** Review Tim 02 mendorong pemisahan pedoman Bayes dari instruksi tutor umum. Tim 01 dan Tim 02 juga menjalankan sesi C-L01. Pada v0.6, saya memperjelas isian soal dan upaya mahasiswa agar tutor dapat menyesuaikan respons ketika mahasiswa belum mencoba. [Review Tim 02 dan revisi v0.6](02-review-dan-uji.qmd)
+- **AI · Kecerdasan artifisial.** Apple Foundation Models dan Gemini menghasilkan respons tutor yang diperiksa terhadap soal dan kunci. Uji lokal v0.6 mencatat 5 dari 6 respons lulus kriteria isi. Pada percobaan fisika yang gagal, tutor mengubah nilai hambatan pada giliran awal. Uji ini memeriksa respons model. Hasil uji pengguna untuk v0.6 belum tercatat. [Uji ulang v0.6](https://github.com/azral1962/kipp-triune-academic-commons/blob/b6d7d0236d2077187947d3d685c7aca4623c4146/topics/01-ai-learning/03-ai-prompts/01-03-01-p-l01.qmd#L189)
+
+## Pertanyaan, saran, dan tindak lanjut
+
+| Masukan dari Tim 02 pada PR #24 | Jawaban dan tindak lanjut |
+|---|---|
+| Bagaimana tutor bisa dipakai di luar soal Bayes? Reviewer menyarankan memisahkan aturan mengajar umum dari pedoman materi. | Pedoman Bayes dijadikan opsional. Saya menguji percakapan dua giliran tentang hukum Ohm. Uji lanjutan perlu memeriksa apakah tutor mempertahankan angka pada soal asli. |
+| Reviewer menyarankan pembanding Sokratik sederhana dan pengecekan apakah tutor memahami upaya mahasiswa serta mengikuti format. | Saya menambahkan pembanding Sokratik pada uji v0.5, memisahkan isian soal dan upaya pada v0.6, serta mencatat hasil penilaian isi dan format secara terpisah. |
+
+[Komentar review Tim 02](https://github.com/azral1962/kipp-triune-academic-commons/pull/24#pullrequestreview-6210881525) · [Commit tindak lanjut](https://github.com/azral1962/kipp-triune-academic-commons/pull/24/commits/43210dd400d13f28bec860b9427d11f685c8a873)
+
+**Status showcase.** Alur demo dan bahan presentasi tersedia. Bukti pelaksanaan dan tanya jawab saat showcase belum tercatat di halaman ini. Masukan di atas berasal dari review GitHub.
